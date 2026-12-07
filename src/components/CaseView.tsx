@@ -1,12 +1,13 @@
 "use client";
 import Link from "next/link";
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { toast } from "sonner";
 import { fromInput, london, showDated, showDay, showFull, showTime, toInput } from "@/lib/calendar";
 import { position, preview, scopeProblem, type Duty } from "@/lib/duties";
 import { ACTS, type ActKind, type Body, type Case, type Draft, type Event, type Investigation, type Level } from "@/lib/events";
-import { HAZARDS, RULES, SOURCES, TENURES, type Hazard } from "@/lib/rules";
+import { HAZARDS, RULES, SOURCES, TENURES, type Hazard, type RuleId } from "@/lib/rules";
 import { dueText, LEVEL_NAMES, timeLeft } from "@/lib/show";
+import { Lanes } from "./Lanes";
 import { Ruler } from "./Ruler";
 import { Field, Tag } from "./ui";
 import { getName, setName, type WorkspaceView } from "./useWorkspace";
@@ -33,8 +34,12 @@ function useSave(ws: WorkspaceView) {
     if (!by.trim()) { setError("Enter your name."); return false; }
     setBusy(true);
     try {
-      await ws.add(bodies.map((b) => ({ ...b, by: by.trim() }) as Draft));
-      setName(by.trim()); setError(null); toast.success(done);
+      const added = await ws.add(bodies.map((b) => ({ ...b, by: by.trim() }) as Draft)), e = added.at(-1);
+      setName(by.trim()); setError(null);
+      const undo = e && (e.type === "decide" || e.type === "investigation" || e.type === "act") ? async () => {
+        try { await ws.add([{ type: "void", caseId: e.caseId, by: e.by, data: { seq: e.seq, reason: "Undone straight after it was recorded" } }]); toast("Undone. Both entries stay on the record."); } catch { toast.error("It couldn't be undone. Strike it out below."); }
+      } : null;
+      toast.success(done, undo ? { duration: 8000, action: { label: "Undo", onClick: () => void undo() } } : undefined);
       return true;
     } catch { setError("It wasn't saved. Your browser may be out of space."); return false; }
     finally { setBusy(false); }
@@ -55,7 +60,7 @@ function moment(v: string, c: Case): number | string {
 const Name = ({ id, value, set }: { id: string; value: string; set: (v: string) => void }) => (
   <Field id={id} label="Your name"><input id={id} className="field max-w-sm" maxLength={80} autoComplete="name" value={value} onChange={(e) => set(e.target.value)} /></Field>
 );
-const Problem = ({ text }: { text: string | null }) => (text ? <p role="alert" className="border-l-4 border-overdue bg-overdue-bg p-3 font-bold">{text}</p> : null);
+const Problem = ({ text }: { text: string | null }) => (text ? <p role="alert" className="border-l-4 border-red bg-overdue-bg p-3 font-bold">{text}</p> : null);
 
 function Decide({ ws, c, onDone }: { ws: WorkspaceView; c: Case; onDone?: () => void }) {
   const last = c.decisions.at(-1)?.data;
@@ -65,6 +70,8 @@ function Decide({ ws, c, onDone }: { ws: WorkspaceView; c: Case; onDone?: () => 
   const [started, setStarted] = useState(last?.level === "emergency" ? toInput(last.startedAt) : c.investigations.length ? "" : toInput(c.awareAt));
   const [by, setBy] = useState(getName);
   const { error, setError, busy, save } = useSave(ws);
+  const title = useRef<HTMLHeadingElement>(null), changing = !!onDone;
+  useEffect(() => { if (changing) title.current?.focus({ preventScroll: true }); }, [changing]);
   const p = preview(c.awareAt);
   const rank: Level[] = ["neither", "significant", "emergency"];
   const floorLevel = last?.level ?? c.suggestion.level;
@@ -87,32 +94,33 @@ function Decide({ ws, c, onDone }: { ws: WorkspaceView; c: Case; onDone?: () => 
       if (reason.trim().length < 5) return setError("Say what made you think it was an emergency later.");
       startedAt = t;
     }
-    if (await save(by, [{ type: "decide", caseId: c.id, data: { level, hazard, startedAt, reason: reason.trim() } }], "Decision recorded")) onDone?.();
+    if (await save(by, [{ type: "decide", caseId: c.id, data: { level, hazard, startedAt, reason: reason.trim() } }], "Decision recorded")) { onDone?.(); document.getElementById("main")?.focus({ preventScroll: true }); scrollTo({ top: 0 }); }
   }
 
   return (
-    <form onSubmit={submit} className="grid gap-6 border-t-8 border-decide bg-surface p-5 sm:p-7">
+    <form onSubmit={submit} className="opens grid gap-6">
       <div>
-        <h2 className="text-3xl">{last ? "Change the decision" : "Your decision"}</h2>
+        <h2 ref={title} tabIndex={-1} className="text-[clamp(1.8rem,3vw,2.5rem)] outline-none">{last ? "Change the decision" : "Your decision"}</h2>
         {!last && <p className="mt-2 max-w-[65ch]">
           <strong>Suggested: {LEVEL_NAMES[c.suggestion.level].toLowerCase()}.</strong>{" "}
           {c.suggestion.signs.length ? <>It noticed {c.suggestion.signs.map((s) => `“${s.phrase}” (${s.label.toLowerCase()})`).join(", ")}.</> : "It saw no particular danger signs, which doesn't mean there are none."}{" "}
           It can be wrong, so read the report yourself. <Link className="link" href="/method">How it suggests</Link>
         </p>}
-        {c.suggestion.signs.some((s) => s.label === "Gas or fumes") && <p className="mt-3 border-l-4 border-overdue bg-overdue-bg p-3 font-bold">Gas? Tell the tenant to leave and call 0800 111 999 now.</p>}
+        {c.suggestion.signs.some((s) => s.label === "Gas or fumes") && <p className="mt-3 border-l-4 border-red bg-overdue-bg p-3 font-bold">Gas? Tell the tenant to leave and call 0800 111 999 now.</p>}
       </div>
       <fieldset>
-        <legend className="font-bold">What is it?</legend>
-        <div className="mt-2 grid gap-3 lg:grid-cols-3">
+        <legend className="sr-only">What is it?</legend>
+        <div className="border-b border-line">
           {choices.map(([l, what, when]) => (
-            <label key={l} className="flex cursor-pointer gap-3 rounded-sm border-2 border-edge p-4 has-checked:border-panel has-checked:shadow-[inset_0_0_0_2px_var(--color-panel)]">
-              <input type="radio" name="level" className="mt-1 size-5 shrink-0 accent-panel" checked={level === l} onChange={() => setLevel(l)} />
-              <span><span className="block font-sign text-xl">{LEVEL_NAMES[l]}</span><span className="block text-muted">{what}</span><span className="mt-2 block font-bold">{when}</span></span>
+            <label key={l} className="choice">
+              <input type="radio" name="level" className="size-5 shrink-0 translate-y-0.5 accent-ink" checked={level === l} onChange={() => setLevel(l)} />
+              <span><span className="block font-sign text-[1.6rem] leading-tight">{LEVEL_NAMES[l]}</span><span className="block font-bold">{when}</span><span className="block text-muted">{what}</span></span>
             </label>
           ))}
         </div>
         <p className="mt-2 text-muted">Dates count from {showTime(c.awareAt)}, when you first knew.</p>
       </fieldset>
+      {level && <div className="unfolds grid gap-6">
       <Field id="hazard" label="Type of hazard"><select id="hazard" className="field max-w-lg" value={hazard} onChange={(e) => setHazard(e.target.value as Hazard)}>{Object.entries(HAZARDS).map(([k, h]) => <option key={k} value={k}>{h.label}</option>)}</select></Field>
       {problem && <p className="border-l-4 border-soon bg-soon-bg p-3"><strong>No clock would start.</strong> {problem} Other legal duties still apply, so keep the case open.</p>}
       {level === "emergency" && <details open={started !== toInput(c.awareAt)}><summary className="min-h-11 py-2 underline">It only looked like an emergency later</summary><Field id="started" label="When did you have reason to think so?" hint="The 24 hours counts from this time instead."><input id="started" type="datetime-local" className="field max-w-sm" value={started} onChange={(e) => setStarted(e.target.value)} aria-describedby="started-hint" /></Field></details>}
@@ -120,9 +128,13 @@ function Decide({ ws, c, onDone }: { ws: WorkspaceView; c: Case; onDone?: () => 
       <Name id="decide-by" value={by} set={setBy} />
       <Problem text={error} />
       <div className="flex flex-wrap gap-3"><button className="btn" disabled={busy}>Confirm decision</button>{onDone && <button type="button" className="btn btn-quiet" onClick={onDone}>Cancel</button>}</div>
+      </div>}
     </form>
   );
 }
+
+/** What usually gets recorded next, so the common case is one press. */
+const LIKELY: Partial<Record<RuleId, ActKind | "investigation">> = { emergency: "investigation", investigate: "investigation", "investigate-extended": "investigation", renewed: "investigation", further: "investigation", "emergency-safe": "safety-done", "emergency-found": "safety-done", safety: "safety-done", "safety-rehoused": "safety-done", summary: "summary", "prevent-begin": "prevent-begun", "prevent-12w": "prevent-begun", "prevent-done": "prevent-done", advice: "advice" };
 
 type Answers = { kind: "renewed" | "further"; investigator: string; inPerson: "" | "yes" | "no"; finding: Level | ""; safety: boolean; prevent: boolean; further: boolean };
 const BLANK: Answers = { kind: "renewed", investigator: "", inPerson: "", finding: "", safety: false, prevent: false, further: false };
@@ -172,11 +184,13 @@ function Record({ ws, c }: { ws: WorkspaceView; c: Case }) {
     }
     if (await save(by, [body], "Added to the record")) setKind("");
   }
-  const openDuties = position(c, ws.now).duties.filter((d) => ["overdue", "soon", "ontime", "open"].includes(d.status));
+  const pos = position(c, ws.now), likely = pos.next ? LIKELY[pos.next.rule] : undefined;
+  const openDuties = pos.duties.filter((d) => ["overdue", "soon", "ontime", "open"].includes(d.status));
 
   return (
-    <form onSubmit={submit} noValidate className="grid gap-5 bg-surface p-5 sm:p-7">
+    <form onSubmit={submit} noValidate className="grid gap-5 border-t-2 border-panel pt-5">
       <h2 className="text-2xl">Record what happened</h2>
+      {likely && kind === "" && <div><button type="button" className="btn" onClick={() => choose(likely)}>{likely === "investigation" ? "Investigation finished" : ACTS[likely]}</button></div>}
       <Field id="kind" label="What happened?">
         <select id="kind" className="field max-w-xl" value={kind} onChange={(e) => choose(e.target.value as typeof kind)}>
           <option value="">Choose</option>
@@ -186,7 +200,7 @@ function Record({ ws, c }: { ws: WorkspaceView; c: Case }) {
         </select>
       </Field>
       {kind === "investigation" && (
-        <div className="grid gap-5">
+        <div className="unfolds grid gap-5">
           {!first && <Field id="ikind" label="Which kind?"><select id="ikind" className="field max-w-xl" value={inv.kind} onChange={(e) => setInv({ ...inv, kind: e.target.value as "renewed" })}><option value="renewed">Renewed: a fresh look at whether it&apos;s a hazard</option><option value="further">Further: working out what repair it needs</option></select></Field>}
           <Field id="investigator" label="Who investigated?" hint="Someone with the skills to judge this hazard, such as a surveyor or electrician."><input id="investigator" className="field max-w-sm" maxLength={120} value={inv.investigator} onChange={(e) => setInv({ ...inv, investigator: e.target.value })} aria-describedby="investigator-hint" /></Field>
           <Choice name="inPerson" legend="Did they visit?" value={inv.inPerson} set={(v) => setInv({ ...inv, inPerson: v as "yes" })} options={[["yes", "Yes, in person"], ["no", "No, from photos or a call"]]} />
@@ -202,13 +216,13 @@ function Record({ ws, c }: { ws: WorkspaceView; c: Case }) {
       )}
       {kind === "close" && openDuties.length > 0 && <p className="border-l-4 border-soon bg-soon-bg p-3"><strong>Still to do:</strong> {[...new Set(openDuties.map((d) => RULES[d.rule].title.toLowerCase()))].join("; ")}. Closing doesn&apos;t end those duties.</p>}
       {kind && (
-        <>
+        <div className="unfolds grid gap-5">
           {kind !== "close" && <Field id="at" label="When? (UK time)"><input id="at" type="datetime-local" className="field max-w-sm" value={at} onChange={(e) => setAt(e.target.value)} /></Field>}
           <Field id="note" label={kind === "close" ? "Why can it be closed?" : "Note"}><textarea id="note" rows={2} maxLength={2000} className="field" value={note} onChange={(e) => setNote(e.target.value)} /></Field>
           <Name id="record-by" value={by} set={setBy} />
           <Problem text={error} />
           <div><button className="btn" disabled={busy}>{kind === "close" ? "Close case" : "Add to the record"}</button></div>
-        </>
+        </div>
       )}
     </form>
   );
@@ -281,7 +295,7 @@ function Reopen({ ws, c }: { ws: WorkspaceView; c: Case }) {
   const [reason, setReason] = useState("");
   const { error, setError, busy, save } = useSave(ws);
   return (
-    <form className="grid gap-4 bg-surface p-5 sm:p-7" onSubmit={async (e) => { e.preventDefault(); if (reason.trim().length < 5) return setError("Say why."); await save(by, [{ type: "reopen", caseId: c.id, data: { reason: reason.trim() } }], "Reopened"); }}>
+    <form className="grid gap-4 border-t-2 border-edge pt-5" onSubmit={async (e) => { e.preventDefault(); if (reason.trim().length < 5) return setError("Say why."); await save(by, [{ type: "reopen", caseId: c.id, data: { reason: reason.trim() } }], "Reopened"); }}>
       <h2 className="text-2xl">This case is closed</h2>
       <Field id="re" label="Why reopen it?"><input id="re" className="field" maxLength={500} value={reason} onChange={(e) => setReason(e.target.value)} /></Field>
       <Name id="re-by" value={by} set={setBy} /><Problem text={error} />
@@ -295,37 +309,37 @@ export function CaseView({ ws, c }: { ws: WorkspaceView; c: Case }) {
   const p = position(c, ws.now);
   const decision = c.decisions.at(-1)?.data;
   const next = p.next && !c.closed ? p.next : null;
+  const quoted = c.text.length > 320 ? "text-lg" : "font-sign text-[clamp(1.25rem,1.9vw,1.65rem)] leading-snug";
   return (
-    <div className="mt-6 grid gap-8">
-      <div>
+    <div className="grid gap-10 pt-4">
+      <div className="opens">
         <Link className="link inline-flex min-h-11 items-center" href={`/app?space=${ws.space}`}>Back to the board</Link>
-        <h1 className="mt-1 text-[clamp(2rem,4vw,3rem)]">{c.home.address}</h1>
-        <p className="mt-2 max-w-[65ch] text-xl whitespace-pre-wrap">{c.text}</p>
-        <p className="mt-2 text-muted">{c.source}. You first knew on {showFull(c.awareAt)}. Case {c.id}.{decision && <> {LEVEL_NAMES[decision.level]}, {HAZARDS[decision.hazard].label.toLowerCase()}.</>}{c.linkedTo && <> Follows <Link className="link" href={`/app?space=${ws.space}&case=${c.linkedTo}`}>case {c.linkedTo}</Link>.</>}</p>
-        <p className="mt-4 flex flex-wrap gap-3">
-          <Link className="btn btn-quiet" href={`/app?space=${ws.space}&case=${c.id}&view=evidence`}>Evidence pack</Link>
-          <Link className="btn btn-quiet" href={`/app?space=${ws.space}&view=new&linked=${c.id}`}>It got worse, or was reported again</Link>
-          {decision && !c.closed && !changing && <button className="btn btn-quiet" onClick={() => setChanging(true)}>Change the decision</button>}
-        </p>
+        <div className="mt-1 flex flex-wrap items-center justify-between gap-x-6 gap-y-2"><h1 className="min-w-0 text-[clamp(2rem,3.4vw,3.1rem)]">{c.home.address}</h1>{decision && <span key={decision.level + c.decisions.length} className={`inked ${c.trail.at(-1)?.type === "decide" ? "fresh" : ""} ${decision.level === "emergency" ? "" : "text-fg"}`}>{LEVEL_NAMES[decision.level]}</span>}</div>
+        <blockquote className={`mt-4 max-w-[60ch] whitespace-pre-wrap ${quoted}`}>{c.text}</blockquote>
+        <p className="mt-3 text-muted">{c.source}. You first knew on {showFull(c.awareAt)}. Case {c.id}.{decision && <> {HAZARDS[decision.hazard].label}.</>}{c.linkedTo && <> Follows <Link className="link" href={`/app?space=${ws.space}&case=${c.linkedTo}`}>case {c.linkedTo}</Link>.</>}</p>
       </div>
 
-      {!c.closed && (!decision || changing) && <Decide key={c.id} ws={ws} c={c} onDone={decision ? () => setChanging(false) : undefined} />}
-
-      {next && (
-        <section aria-labelledby="next" className={`border-t-8 bg-surface p-5 sm:p-7 ${next.status === "overdue" ? "border-overdue" : next.status === "soon" ? "border-soon" : "border-ontime"}`}>
-          <p className="tnum font-sign text-[clamp(2.6rem,7vw,4.5rem)] leading-none">{timeLeft(next, ws.now)}</p>
-          <h2 id="next" className="mt-3 text-2xl">{RULES[next.rule].title}{next.due !== null && `, ${dueText(next)}`}</h2>
+      {next && !changing && (
+        <section aria-labelledby="next" className="opens" style={{ animationDelay: "90ms" }}>
+          <p key={next.rule} className={`clockface tnum text-[clamp(2.7rem,5.2vw,4.6rem)] leading-none font-bold tracking-tight ${next.status === "overdue" ? "text-overdue" : next.status === "soon" ? "text-soon" : "text-ontime"}`}>{timeLeft(next, ws.now)}</p>
+          <h2 id="next" className="mt-3 text-[1.7rem]">{RULES[next.rule].title}{next.due !== null && `, ${dueText(next)}`}</h2>
           <p className="mt-1 text-muted">{RULES[next.rule].limit}{next.due !== null && next.rule !== "rehouse" && next.rule !== "advice" && `, counted from when ${next.because}`}. {RULES[next.rule].reg}.</p>
           {next.due !== null && <div className="mt-5"><Ruler big play duty={next} now={ws.now} /></div>}
         </section>
       )}
-      {p.outOfScope && !c.closed && <p className="border-l-8 border-edge bg-surface p-5"><strong>No Awaab&apos;s Law clock.</strong> {p.outOfScope} Other repair and safety duties may still apply.</p>}
-
-      {p.duties.length > 0 && <section aria-labelledby="duties"><h2 id="duties" className="text-2xl">Every deadline</h2><ul className="mt-3">{p.duties.map((d, i) => <DutyRow key={i} d={d} now={ws.now} />)}</ul>{!c.closed && c.investigations.some((i) => i.data.finding !== "neither") && <p className="border-t border-line pt-3 text-muted">Keep the tenant told about timing and progress until the work is done, and tell them when it is (Reg 14).</p>}</section>}
-
+      {!c.closed && (!decision || changing) && <Decide key={c.id} ws={ws} c={c} onDone={decision ? () => setChanging(false) : undefined} />}
+      {p.outOfScope && !c.closed && <p className="border-l-4 border-edge bg-surface p-5"><strong>No Awaab&apos;s Law clock.</strong> {p.outOfScope} Other repair and safety duties may still apply.</p>}
       {c.closed ? <Reopen ws={ws} c={c} /> : decision && !changing && <Record ws={ws} c={c} />}
 
-      <section aria-labelledby="trail"><h2 id="trail" className="text-2xl">Audit trail</h2><p className="text-muted">Entries can be added or struck out, never changed.</p><Trail ws={ws} c={c} editable={!c.closed} /></section>
+      {p.duties.length > 0 && <section aria-labelledby="duties"><h2 id="duties" className="text-[1.7rem]">Every deadline</h2><div className="mt-4"><Lanes duties={p.duties} now={ws.now} scrub={!c.closed} /></div><ul className="mt-5">{p.duties.map((d, i) => <DutyRow key={i} d={d} now={ws.now} />)}</ul>{!c.closed && c.investigations.some((i) => i.data.finding !== "neither") && <p className="border-t border-line pt-3 text-muted">Keep the tenant told about timing and progress until the work is done, and tell them when it is (Reg 14).</p>}</section>}
+
+      <p className="flex flex-wrap gap-3">
+        <Link className="btn btn-quiet" href={`/app?space=${ws.space}&case=${c.id}&view=evidence`}>Evidence pack</Link>
+        <Link className="btn btn-quiet" href={`/app?space=${ws.space}&view=new&linked=${c.id}`}>It got worse, or was reported again</Link>
+        {decision && !c.closed && !changing && <button className="btn btn-quiet" onClick={() => { setChanging(true); scrollTo({ top: 0 }); }}>Change the decision</button>}
+      </p>
+
+      <section aria-labelledby="trail"><h2 id="trail" className="text-[1.7rem]">Audit trail</h2><p className="text-muted">Entries can be added or struck out, never changed.</p><Trail ws={ws} c={c} editable={!c.closed} /></section>
     </div>
   );
 }

@@ -33,17 +33,23 @@ async function addHome(page: Page, ref = "H1", address = "1 Test Street", tenure
   await page.getByRole("button", { name: "Add home" }).click();
   await expect(page.getByRole("heading", { name: /^Homes \([1-9]/ })).toBeVisible();
 }
+async function tell(page: Page, ref: string, text: string) {
+  await page.getByLabel("Which home?").selectOption(ref);
+  await page.getByRole("button", { name: "Next" }).click();
+  await page.getByLabel("What was reported?").fill(text);
+  await page.getByRole("button", { name: "Next" }).click();
+}
 async function report(page: Page, text: string, msAgo = HOUR, ref = "H1") {
   await page.goto("/app?space=mine&view=new");
-  await page.getByLabel("Which home?").selectOption(ref);
-  await page.getByLabel("What was reported?").fill(text);
+  await tell(page, ref, text);
   await page.getByLabel("When did you first know?").fill(stamp(msAgo));
   await page.getByLabel("Your name").fill("Alex");
   await page.getByRole("button", { name: "Save report" }).click();
   await expect(page.getByRole("heading", { name: "Your decision" })).toBeVisible();
 }
-async function decide(page: Page, level: string) {
+async function decide(page: Page, level: string, name?: string) {
   await page.getByRole("radio", { name: new RegExp(`^${level}`) }).check();
+  if (name) await page.getByLabel("Your name").fill(name);
   await page.getByRole("button", { name: "Confirm decision" }).click();
 }
 
@@ -60,32 +66,126 @@ for (const path of ["/", "/rules", "/method", "/app?space=demo", "/app?space=dem
   });
 }
 
-test("home page: the block is live and a report gets a suggestion a person must confirm", async ({ page }) => {
+test("home page: step into a flat, decide, and come back", async ({ page }) => {
   await page.goto("/");
-  await expect(page.getByRole("link", { name: /Flat 7, Fernley Court: Decide/ })).toBeVisible();
-  await page.getByLabel(/What did they say/).fill("smell of gas in the kitchen");
-  await page.getByRole("button", { name: "Suggest a category" }).click();
-  await expect(page.getByText("Suggested: emergency")).toBeVisible();
-  await expect(page.getByText(/Investigate and make safe by/)).toHaveCount(0);
-  await page.locator("label", { hasText: "Emergency" }).click();
-  await expect(page.getByText(/Investigate and make safe by/)).toBeVisible();
+  await page.getByRole("button", { name: /Flat 7\b/ }).filter({ visible: true }).first().click();
+  const flat = page.getByRole("dialog", { name: "Flat 7" });
+  await expect(flat.getByText("0800 111 999")).toBeVisible();
+  await flat.getByRole("button", { name: /^Emergency/ }).click();
+  await expect(flat.getByText(/Investigate the emergency, by/)).toBeVisible();
+  await page.keyboard.press("Escape");
+  await expect(flat).toHaveCount(0);
+  await page.getByLabel("Move time forward").fill("240");
+  await expect(page.getByText(/^If nobody acts by/)).toBeVisible();
+});
+
+test("home page: the story can be decided, and the price and questions work", async ({ page }) => {
+  await page.goto("/");
+  await page.waitForTimeout(500);
+  await page.evaluate(() => { const w = document.querySelector<HTMLElement>(".court")!; scrollTo({ top: 0.49 * (w.offsetHeight - innerHeight), behavior: "instant" }); });
+  const story = page.getByRole("region", { name: "One report, start to finish" });
+  await story.getByRole("button", { name: "Significant" }).click();
+  await expect(story.getByText(/calls it an emergency/)).toBeVisible();
   await page.getByLabel(/How many homes/).fill("900");
   await expect(page.getByText("£900 a year")).toBeAttached();
-  await page.getByRole("button", { name: "Where do tenants' details go?" }).click();
-  await expect(page.getByText(/There is no Hazardclock server/)).toBeVisible();
+  await page.getByRole("button", { name: "Can it get the category wrong?" }).click();
+  await expect(page.getByText(/a named person decides every case/)).toBeVisible();
   await axe(page);
 });
 
 test("demo in one click, no sign-up, and reset", async ({ page }) => {
   await page.goto("/");
-  await page.getByRole("link", { name: "Try the demo" }).click();
+  await page.locator("header").getByRole("link", { name: "Open the demo" }).click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("2 need a decision, 2 overdue, 3 due soon.");
   await page.getByRole("link", { name: /Flat 7/ }).first().click();
-  await page.getByLabel("Your name").fill("Visitor");
-  await decide(page, "Emergency");
+  await decide(page, "Emergency", "Visitor");
   await expect(page.getByRole("heading", { name: /Investigate the emergency, by/ })).toBeVisible();
-  await page.getByRole("button", { name: "Reset the demo" }).click();
+  await page.getByRole("button", { name: "Undo" }).click();
   await expect(page.getByRole("heading", { name: "Your decision" })).toBeVisible();
+  await expect(page.getByText("Struck out: Undone straight after")).toBeVisible();
+  await page.getByRole("button", { name: "Reset the demo" }).click();
+  await expect(page.getByText("Struck out:")).toHaveCount(0);
+});
+
+test("the board: look ahead, filter, find, and open a home from its window", async ({ page }) => {
+  await page.goto("/app?space=demo");
+  const h1 = page.getByRole("heading", { level: 1 });
+  await page.getByLabel("Look ahead").fill("200");
+  await expect(h1).toContainText("5 overdue");
+  await page.getByRole("button", { name: "Back to now" }).click();
+  await expect(h1).toContainText("2 overdue");
+  await page.getByRole("button", { name: "2 Overdue" }).click();
+  await expect(page.getByRole("heading", { level: 2 })).toHaveText(["Overdue (2)"]);
+  await page.getByLabel("Find a case").fill("zzz");
+  await page.getByRole("button", { name: "Show them all" }).click();
+  await page.getByLabel("Find a case").fill("boiler");
+  await expect(page.getByRole("main").getByRole("listitem")).toHaveCount(1);
+  await page.getByRole("button", { name: /Flat 18, Fernley Court$/ }).click();
+  await expect(h1).toHaveText("Flat 18, Fernley Court");
+  await page.getByLabel("Look at another day").press("ArrowRight");
+  await expect(page.getByText(/If nothing more is done by/)).toBeVisible();
+});
+
+test("a report goes to the home whose window was pressed, and nothing about it reaches the address bar", async ({ page }) => {
+  await page.goto("/app?space=demo&view=new");
+  await page.getByLabel("Which home?").selectOption("FC05");
+  await page.getByRole("link", { name: "Board" }).click();
+  await page.getByRole("link", { name: "Log a report" }).click();
+  await expect(page.getByLabel("Which home?")).toHaveValue("");
+  await page.getByRole("link", { name: "Board" }).click();
+  await page.getByLabel("Look ahead").fill("200");
+  await page.getByRole("link", { name: /Flat 22/ }).click();
+  await page.getByRole("link", { name: "Back to the board" }).click();
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("2 overdue");
+  if (page.viewportSize()!.width < 1000) return; // an empty window has no label to press with a finger
+  await page.waitForTimeout(3500);
+  const box = (await page.locator("canvas").boundingBox())!;
+  let label = "";
+  scan: for (let y = 0.35; y < 0.75; y += 0.04) for (let x = 0.05; x < 0.8; x += 0.04) {
+    await page.mouse.move(box.x + x * box.width, box.y + y * box.height);
+    const tip = page.getByText(/, nothing reported$/);
+    if (await tip.count()) { label = (await tip.first().innerText()).replace(", nothing reported", ""); await page.mouse.click(box.x + x * box.width, box.y + y * box.height); break scan; }
+  }
+  expect(label).toMatch(/^Flat \d+, Fernley Court$/);
+  await expect(page.getByRole("heading", { name: "Log a report" })).toBeVisible();
+  await expect(page.getByRole("main").getByText(label, { exact: true })).toBeVisible();
+  expect(page.url()).not.toContain("FC");
+});
+
+test("a second Enter on the way can't save a report unread", async ({ page }) => {
+  await addHome(page);
+  await page.goto("/app?space=mine&view=new");
+  await page.getByLabel("Which home?").selectOption("H1");
+  await page.getByRole("button", { name: "Next" }).click();
+  await page.getByLabel("What was reported?").fill("damp");
+  await page.getByRole("button", { name: "Next" }).focus();
+  await page.keyboard.press("Enter");
+  await page.keyboard.press("Enter");
+  await expect(page.getByLabel("When did you first know?")).toBeVisible();
+  await page.waitForTimeout(400);
+  await expect(page.getByRole("button", { name: "Save report" })).toBeVisible();
+});
+
+test("the building can be hidden, and stays hidden", async ({ page }) => {
+  await page.goto("/app?space=demo");
+  await page.getByRole("button", { name: "Hide the building" }).click();
+  await expect(page.locator("canvas")).toHaveCount(0);
+  await page.reload();
+  await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
+  await expect(page.locator("canvas")).toHaveCount(0);
+  await page.getByRole("button", { name: "Show the building" }).click();
+  await expect(page.locator("canvas")).toHaveCount(1);
+});
+
+test("works without 3D", async ({ page }) => {
+  await page.addInitScript(() => { const get = HTMLCanvasElement.prototype.getContext; HTMLCanvasElement.prototype.getContext = function (this: HTMLCanvasElement, k: string, ...a: unknown[]) { return k.startsWith("webgl") ? null : (get as (...x: unknown[]) => unknown).call(this, k, ...a); } as never; });
+  await page.goto("/app?space=demo");
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("2 need a decision, 2 overdue, 3 due soon.");
+  await expect(page.locator("canvas")).toHaveCount(0);
+  await page.goto("/");
+  await page.getByRole("button", { name: /Flat 7\b/ }).filter({ visible: true }).first().click();
+  await expect(page.getByRole("dialog", { name: "Flat 7" })).toBeVisible();
+  (page as Page & { bad: string[] }).bad.length = 0; // three.js logs that WebGL is missing
 });
 
 test("an emergency, start to finish", async ({ page }) => {
@@ -94,7 +194,7 @@ test("an emergency, start to finish", async ({ page }) => {
   await expect(page.getByText("Suggested: emergency.")).toBeVisible();
   await expect(page.getByText("Every deadline")).toHaveCount(0); // no clock yet
   await decide(page, "Emergency");
-  await expect(page.getByText(/^2[12]h \d+m left$/)).toBeVisible(); // from awareness, not from confirming
+  await expect(page.getByText(/^2[12]h \d+m left$/).first()).toBeVisible(); // from awareness, not from confirming
   await axe(page);
 
   await page.getByLabel("What happened?").selectOption("investigation");
@@ -154,11 +254,17 @@ test("a licence sets no clock and says why", async ({ page }) => {
 test("refuses the future, dates before the law, and missing answers", async ({ page }) => {
   await addHome(page);
   await page.goto("/app?space=mine&view=new");
-  await page.getByRole("button", { name: "Save report" }).click();
-  await expect(page.getByText("Choose a home", { exact: true }).last()).toBeVisible();
+  await page.getByRole("button", { name: "Next" }).click();
+  await expect(page.getByRole("alert").filter({ hasText: "Choose a home" })).toBeVisible();
   await expect(page.getByLabel("Which home?")).toBeFocused();
   await page.getByLabel("Which home?").selectOption("H1");
-  await page.getByLabel("What was reported?").fill("x");
+  await page.getByRole("button", { name: "Next" }).click();
+  await expect(page.getByLabel("What was reported?")).toBeFocused();
+  await page.getByRole("button", { name: "Next" }).click();
+  await expect(page.getByText("Write what was reported")).toBeVisible();
+  await page.getByLabel("What was reported?").fill("I can smell gas");
+  await expect(page.getByText("0800 111 999")).toBeVisible();
+  await page.getByRole("button", { name: "Next" }).click();
   await page.getByLabel("When did you first know?").fill(stamp(-48 * HOUR));
   await page.getByRole("button", { name: "Save report" }).click();
   await expect(page.getByText("That's in the future")).toBeVisible();
@@ -255,7 +361,7 @@ test("keyboard only: skip link, then decide a case", async ({ page }) => {
   await page.goto("/app?space=demo&case=D15");
   await expect(page.getByRole("heading", { name: "Your decision" })).toBeVisible();
   await page.evaluate(() => (document.activeElement as HTMLElement)?.blur());
-  const until = async (ok: () => Promise<boolean>) => { for (let i = 0; i < 40; i++) { await page.keyboard.press("Tab"); if (await ok()) return; } throw new Error("never reached"); };
+  const until = async (ok: () => Promise<boolean>) => { for (let i = 0; i < 60; i++) { await page.keyboard.press("Tab"); if (await ok()) return; } throw new Error("never reached"); };
   const focused = () => page.evaluate(() => { const e = document.activeElement as HTMLElement; return { text: e.textContent ?? "", id: e.id, type: (e as HTMLInputElement).type, outline: getComputedStyle(e).outlineStyle }; });
   await until(async () => (await focused()).type === "radio");
   await page.keyboard.press("Space");
@@ -273,9 +379,8 @@ for (const timezoneId of ["Asia/Kolkata", "America/Los_Angeles"]) {
       await page.clock.setFixedTime("2027-07-01T22:30:00Z"); // 23:30 on 1 July in England
       await addHome(page);
       await page.goto("/app?space=mine&view=new");
+      await tell(page, "H1", "Damp patch spreading");
       await expect(page.getByLabel("When did you first know?")).toHaveValue("2027-07-01T23:30");
-      await page.getByLabel("Which home?").selectOption("H1");
-      await page.getByLabel("What was reported?").fill("Damp patch spreading");
       await page.getByRole("button", { name: "Save report" }).click();
       await expect(page.getByText("Investigate and make safe by Fri 2 Jul, 23:30")).toBeVisible();
       await expect(page.getByText("Investigate by the end of Thu 15 Jul")).toBeVisible();
@@ -287,7 +392,8 @@ test.describe("reduced motion", () => {
   test.use({ contextOptions: { reducedMotion: "reduce" } });
   test("nothing moves", async ({ page }) => {
     await page.goto("/");
-    await expect(page.getByRole("link", { name: /Flat 7, Fernley Court/ })).toBeVisible();
+    await expect(page.getByRole("button", { name: /Flat 7\b/ }).filter({ visible: true }).first()).toBeVisible();
+    await page.waitForTimeout(1500);
     expect(await page.evaluate(() => document.getAnimations().filter((a) => a.playState === "running").length)).toBe(0);
   });
 });
@@ -312,7 +418,7 @@ test("a wrong tenancy type can be corrected, and it's on the record", async ({ p
   await expect(page.getByRole("heading", { name: "Add one home" })).toBeVisible();
   await fits(page);
   await page.goto(url);
-  await expect(page.getByText(/^2[23]h \d+m left$/)).toBeVisible();
+  await expect(page.getByText(/^2[23]h \d+m left$/).first()).toBeVisible();
   await expect(page.getByText("Homes added or corrected")).toBeVisible();
 });
 
@@ -330,7 +436,7 @@ test("an emergency found after a 'neither' decision starts a clock", async ({ pa
   await expect(page.getByRole("alert").filter({ hasText: "needs work to make the home safe" })).toBeVisible();
   await page.getByLabel("Work to make the home safe").check();
   await page.getByRole("button", { name: "Add to the record" }).click();
-  await expect(page.getByText(/^23h \d+m left$/)).toBeVisible();
+  await expect(page.getByText(/^23h \d+m left$/).first()).toBeVisible();
   await page.getByLabel("What happened?").selectOption("investigation");
   await expect(page.getByLabel("Who investigated?")).toHaveValue(""); // answers don't carry over
 });

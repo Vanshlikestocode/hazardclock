@@ -24,6 +24,10 @@ A static Next.js site. No server code, no database, no accounts, no analytics, n
 | Static export | Tenant data can't reach a server that doesn't exist; a strict CSP (`connect-src 'self'`) enforces it | Reminders and sharing need accounts later |
 | Triage is logistic regression plus safety rules, max of both | Runs instantly offline, inspectable, no API. Rules can only raise | Trained on synthetic text; see `ml/README.md` |
 
+## The block
+
+`src/scene/court.ts` draws it, knowing only window numbers and statuses. `src/lib/windows.ts` (pure, tested) decides which home sits behind each of the 24 windows. `useCourt.ts` loads it late and stops it when it isn't needed. The board works the same without it.
+
 ## Time
 
 All law is UK time. Instants are stored as UTC; form values are read as Europe/London whatever the device is set to. Working-day deadlines end at London midnight. The 24 hours is elapsed time.

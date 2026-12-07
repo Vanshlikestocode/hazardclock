@@ -3,35 +3,32 @@
 1. **Product.** Tells a small landlord which legal hazard deadline is next and proves it was met.
 2. **Users.** Housing officers at a desk, interrupted, many times a day; a manager glancing once.
 3. **Industry.** English social housing. They trust GOV.UK plainness, wall planners, gas-safety certificates.
-4. **Personality.** Plain, steady, exact. Must not feel like a tech start-up or a horror story about mould.
-5. **Colour.** A 1950s post-war estate in daylight: concrete, render and painted spandrel panels.
-   - Concrete base, white surfaces, soot ink.
-   - **Panel green** = brand and every action.
-   - **Status only, never decoration:** signal red = overdue, works yellow = due soon, sky blue = on time, plum = needs a person's decision. Each also has a word and a shape.
-6. **Type.** Hammersmith One (Johnston's lettering, the voice of London's public signs) for headings and numerals. Atkinson Hyperlegible Next (Braille Institute) for everything else: built to be read by anyone.
-7. **References.** Golden Lane Estate (grid of coloured panels); a wall year-planner (hatched weekends); the CP12 gas certificate (boxed, numbered evidence); London bus-stop timetable (time as the biggest thing).
-8. **Components.** Block façade, day ruler, duty row, case sheet, status tag, forms, file drop, tables, dialogs, toasts, empty and error states.
-9. **Information.** Board first: decide, overdue, due soon, on time. A case opens as a page: what to do next, why that date, what happened. Rules and Method are public.
-10. **Signature.** **The day ruler**: every deadline drawn as the working days that count, with weekends and bank holidays hatched out. On the landing page it is joined by **the block**: a façade where each window is a home and its panel shows the real demo status.
+4. **Personality.** Plain, steady, humane. The law is named after a child who died: no gore, no jokes, no scores.
+5. **Colour.** A brick block on a wet night. Storm green dark (`#0a1713`), warm white text (`#ffe9d6`), wet brick.
+   - **Peach** (`#ffb98a`) = lit windows, and every action.
+   - **Status only, never decoration:** white = needs a decision, red = overdue, amber = due soon, mint = on time. Each also has a word.
+   - **Paper** (white) = the record: anything printed or kept as evidence.
+6. **Type.** Young Serif for headings. Atkinson Hyperlegible Next for everything else and for all numbers, because Young Serif's "1" looks like "I".
+7. **References.** doomscalise.com (one scene you move through), Golden Lane Estate (a façade as a grid), a wall year-planner (hatched weekends), the CP12 gas certificate (numbered evidence).
+8. **Components.** The block, fortnight strip, deadline lanes, day ruler, job row, status tag, choice row, paper sheet, forms, file drop, toasts with undo, empty and error states.
+9. **Information.** Board first: the block on one side, the working list on the other. A case opens as a page while the camera goes in through its window: what to do next, why that date, what happened.
+10. **Signature.** **The block.** Each window is a home, and its light is that home's most urgent deadline. Drag time forward and watch what happens if nobody acts.
 
-## Directions considered
+## Rules for the scene
 
-- *Night estate, lit windows* (dark, amber): striking, but the same near-black-plus-warm-accent as other projects, and wrong for a desk tool.
-- *GOV.UK clone*: trusted, but impersonates government.
-- ***Daylight estate*** (chosen): nothing else in the portfolio is light and architectural, and the panel grid is already a status board.
+- It never slows the work: the list responds at once and the camera catches up.
+- Everything in it has an ordinary control too, and it can be hidden for good. Without WebGL the list takes the full width.
+- It stops when hidden, off screen, or (on the board) untouched for 25 seconds. Under reduced motion it is a still.
+- Only the demo's rooms are furnished to match their cases. For a landlord's own homes the camera stops at the window.
+- All of it is built in code (`src/scene/court.ts`); no outside models or pictures.
 
 ## Wireframes
 
-    LANDING  [ headline + button ][ the block: 24 windows, live status ]
-             [ try it: type a report -> suggestion -> dates on a day ruler ]
-             [ what each date is based on ] [ price slider ] [ what's not built ] [ legal ]
-    BOARD    Needs a decision (n) ... Overdue ... Due soon ... On time  | rows: time left, duty, home, ruler
-    CASE     next duty huge | duties with rulers | record what happened | audit trail
-
-## Motion
-
-Façade panels fill in once on load (anime.js); ruler days fill in when a date is first calculated; nothing loops. Off under reduced motion.
+    LANDING  [ the block, live; drag 21 days ] -> scroll: one report, start to finish -> price -> questions
+    BOARD    [ the block ] | counts, fortnight strip, filters, rows: time left, duty, home, ruler
+    CASE     [ the room ]  | the report, time left, record what happened, lanes, audit trail
+    REPORT   which home (or press its window) -> what was said -> when
 
 ## Libraries
 
-React Bits (count-up), Kokonut UI (file upload), Watermelon UI (if one fits), ECharts (coming workload), anime.js (façade, ruler), Sonner (toasts). All restyled to tokens; nothing pulled that has no job.
+three.js (the block), Motion (rows sliding to their place), anime.js (ruler), Sonner (toasts and undo). React Bits count-up, Kokonut UI slide-text button and Watermelon UI accordion, restyled. The charts are hand-made.

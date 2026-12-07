@@ -40,8 +40,8 @@ export function onChange(space: Space, f: () => void): () => void {
 export const load = (space: Space) => run<Event[]>(space, "readonly", (s) => s.getAll() as IDBRequest<Event[]>);
 
 /** Adds to the end of the trail. If another tab got there first, the last seal has changed and we try again. */
-export async function append(space: Space, drafts: (Draft & { at?: number })[], now = Date.now()): Promise<void> {
-  if (!drafts.length) return;
+export async function append(space: Space, drafts: (Draft & { at?: number })[], now = Date.now()): Promise<Event[]> {
+  if (!drafts.length) return [];
   for (let attempt = 0; ; attempt++) {
     let stale = false;
     const events = await chain((await load(space)).at(-1), drafts, now);
@@ -53,7 +53,8 @@ export async function append(space: Space, drafts: (Draft & { at?: number })[], 
           else { stale = true; s.transaction.abort(); }
         };
       });
-      return announce(space);
+      announce(space);
+      return events;
     } catch (err) {
       if (!stale || attempt >= 5) throw err;
     }

@@ -20,8 +20,9 @@ export function Evidence({ ws, c }: { ws: WorkspaceView; c: Case }) {
     ["Produced", showFull(ws.now)],
   ];
   return (
-    <article className="mt-6 max-w-[56rem]">
+    <article className="mt-6">
       <p className="no-print mb-6 flex flex-wrap gap-3"><button className="btn" onClick={() => print()}>Print or save as PDF</button><Link className="btn btn-quiet" href={`/app?space=${ws.space}&case=${c.id}`}>Back to the case</Link></p>
+      <div className="paper opens px-5 py-7 shadow-[0_20px_80px_#000a] sm:px-12 sm:py-12 print:p-0 print:shadow-none">
       {ws.space === "demo" && <p className="mb-3 font-bold">Demo: this landlord and these homes are made up.</p>}
       <h1 className="text-4xl">Evidence pack: case {c.id}</h1>
       <dl className="mt-5">{facts.map(([k, v]) => <div key={k} className="grid gap-x-6 border-t border-line py-2 sm:grid-cols-[11rem_minmax(0,1fr)] print:grid-cols-[11rem_minmax(0,1fr)]"><dt className="font-bold">{k}</dt><dd className="whitespace-pre-wrap">{v}</dd></div>)}</dl>
@@ -33,6 +34,7 @@ export function Evidence({ ws, c }: { ws: WorkspaceView; c: Case }) {
       <p className="mt-2">Deadlines calculated from the {SOURCES.regs.name} as amended by SI 2026/1195, checked {CHECKED}. Entries are dated by the computer they were made on. {ws.broken ? `The seal on this record is broken at entry ${ws.broken}: something was changed or removed.` : "Every entry's seal was checked when this was produced, and none was broken."}</p>
       <p className="mt-2">Last seal (SHA-256): <code className="text-[0.85rem] break-all">{ws.events.at(-1)?.hash}</code></p>
       <p className="mt-2">This is a record kept by the landlord. It isn&apos;t legal advice or a finding that the law was followed.</p>
+      </div>
     </article>
   );
 }

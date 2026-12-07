@@ -46,6 +46,9 @@ export function dayOff(day: Day): string | null {
   return null;
 }
 
+/** For drawing only: a day past the published bank holidays shows as plain instead of stopping the page. */
+export const offIfKnown = (day: Day) => (day < FIRST_KNOWN_DAY || day > LAST_KNOWN_DAY ? null : dayOff(day));
+
 export type CountedDay = { day: Day; off: string | null };
 
 /** The run of days after `trigger` up to and including the nth working day. */

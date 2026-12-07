@@ -34,7 +34,7 @@ function AccordionTrigger({
       <AccordionPrimitive.Trigger
         data-slot="accordion-trigger"
         className={cn(
-          "group flex flex-1 items-center justify-between gap-4 py-4 text-left text-lg font-bold hover:underline",
+          "group flex flex-1 items-center justify-between gap-4 py-5 text-left font-sign text-[clamp(1.3rem,2vw,1.75rem)] leading-tight transition-[padding] duration-200 hover:pl-3",
           className
         )}
         {...props}
@@ -54,10 +54,10 @@ function AccordionContent({
   return (
     <AccordionPrimitive.Content
       data-slot="accordion-content"
-      className="overflow-hidden"
+      className="overflow-hidden data-[state=open]:animate-[unfolds_.3s_both]"
       {...props}
     >
-      <div className={cn("max-w-[65ch] pb-5 text-muted", className)}>{children}</div>
+      <div className={cn("max-w-[65ch] pb-6 text-lg text-muted", className)}>{children}</div>
     </AccordionPrimitive.Content>
   )
 }

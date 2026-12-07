@@ -39,7 +39,7 @@ export default function SlideTextButton({
   const variantStyles =
     variant === "ghost"
       ? "border-2 border-fg text-fg hover:bg-surface"
-      : "bg-panel text-white hover:bg-panel-deep";
+      : "bg-panel text-on hover:bg-panel-deep";
 
   return (
     <Link

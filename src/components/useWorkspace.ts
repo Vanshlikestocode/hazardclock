@@ -1,5 +1,6 @@
 "use client";
 import { useCallback, useEffect, useMemo, useState } from "react";
+import { toast } from "sonner";
 import { HOUR } from "@/lib/calendar";
 import { demoEvents } from "@/lib/demo";
 import { chain, firstBroken, fold, type Draft, type Event } from "@/lib/events";
@@ -8,11 +9,12 @@ import * as store from "@/lib/store";
 export type WorkspaceView = {
   space: store.Space; events: Event[]; now: number; broken: number | null;
   homes: ReturnType<typeof fold>["homes"]; cases: ReturnType<typeof fold>["cases"]; voided: ReturnType<typeof fold>["voided"];
-  add: (drafts: Draft[]) => Promise<void>; replace: (events: Event[]) => Promise<void>; resetDemo: () => Promise<void>;
+  add: (drafts: Draft[]) => Promise<Event[]>; replace: (events: Event[]) => Promise<void>; resetDemo: () => Promise<void>;
 };
 
 async function seedDemo() {
   const now = Date.now();
+  toast.dismiss(); // an Undo left on screen would strike out the wrong entry
   await store.replace("demo", await chain(undefined, demoEvents(now), now));
 }
 
@@ -43,10 +45,11 @@ export function useWorkspace(space: store.Space): { view: WorkspaceView | null; 
   }, [space]);
 
   const add = useCallback(async (drafts: Draft[]) => {
-    await store.append(space, drafts);
+    const added = await store.append(space, drafts);
     if (space === "mine") void navigator.storage?.persist?.();
+    return added;
   }, [space]);
-  const replace = useCallback((events: Event[]) => store.replace(space, events), [space]);
+  const replace = useCallback((events: Event[]) => { toast.dismiss(); return store.replace(space, events); }, [space]);
 
   const view = useMemo(
     () => (loaded && loaded.space === space ? { ...loaded, ...fold(loaded.events), now, add, replace, resetDemo: seedDemo } : null),
