@@ -1,0 +1,43 @@
+{
+  "name": "hazardclock",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "dev": "next dev -p 3911",
+    "build": "next build",
+    "serve": "node scripts/serve.mjs",
+    "lint": "eslint .",
+    "types": "tsc --noEmit",
+    "test": "vitest run",
+    "train": "node ml/train.mjs",
+    "e2e": "playwright test"
+  },
+  "dependencies": {
+    "@radix-ui/react-accordion": "^1.3.2",
+    "animejs": "^4.5.0",
+    "echarts": "^6.1.0",
+    "motion": "^15.0.1",
+    "next": "^16.4.6",
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0",
+    "sonner": "^2.0.8"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "1.61.1",
+    "@tailwindcss/turbopack": "^4.3.3",
+    "@types/node": "^20.19.43",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.4.6",
+    "fake-indexeddb": "^6.2.9",
+    "tailwindcss": "^4.3.3",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.12"
+  },
+  "overrides": {
+    "playwright-core": "1.61.1"
+  }
+}

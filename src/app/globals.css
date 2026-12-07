@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+/* A post-war estate in daylight: concrete, render, painted panels. Red, yellow, blue and plum
+   only ever mean a deadline's status; green only ever means "you can do this". */
+@theme {
+  --color-*: initial;
+  --color-white: #ffffff;
+  --color-bg: #e7ebe7;
+  --color-surface: #ffffff;
+  --color-sunk: #d9dfda;
+  --color-line: #bfc8c2;
+  --color-edge: #66736d;
+  --color-fg: #15201c;
+  --color-muted: #46534e;
+  --color-panel: #0d5a45;
+  --color-panel-deep: #093f31;
+  --color-overdue: #ab1419;
+  --color-overdue-bg: #fbe4e2;
+  --color-soon: #ffc526;
+  --color-soon-bg: #fff2c9;
+  --color-ontime: #1c5a86;
+  --color-ontime-bg: #dcebf5;
+  --color-decide: #69295f;
+  --color-decide-bg: #f2e3ef;
+  --font-sans: var(--font-atkinson), sans-serif;
+  --font-sign: var(--font-hammersmith), var(--font-atkinson), sans-serif;
+  --radius-sm: 4px;
+}
+@layer base {
+  html { background: var(--color-bg); color: var(--color-fg); font-family: var(--font-sans); font-size: 17px; line-height: 1.5; scroll-padding-top: 1rem; }
+  body { min-height: 100dvh; overflow-wrap: anywhere; }
+  h1, h2, h3 { font-family: var(--font-sign); font-weight: 700; line-height: 1.12; text-wrap: balance; }
+  :focus-visible { outline: 3px solid var(--color-fg); outline-offset: 3px; }
+  a { text-underline-offset: 3px; }
+  button, summary, select { cursor: pointer; }
+  button:disabled { cursor: not-allowed; }
+  input, select, textarea { font: inherit; }
+  ::selection { background: var(--color-soon); color: var(--color-fg); }
+}
+@layer components {
+  .field { width: 100%; min-height: 46px; border: 2px solid var(--color-edge); border-radius: 4px; background: var(--color-surface); padding: 8px 12px; }
+  .field:focus { border-color: var(--color-fg); }
+  .field[aria-invalid="true"] { border-color: var(--color-overdue); }
+  .btn { display: inline-flex; min-height: 46px; align-items: center; justify-content: center; gap: 8px; border-radius: 4px; padding: 8px 18px; font-weight: 700; background: var(--color-panel); color: #fff; transition: background-color 120ms, transform 120ms; }
+  .btn:hover { background: var(--color-panel-deep); }
+  .btn:active { transform: scale(0.98); }
+  .btn-quiet { background: transparent; color: var(--color-fg); border: 2px solid var(--color-edge); }
+  .btn-quiet:hover { background: var(--color-surface); border-color: var(--color-fg); }
+  .btn-danger { background: var(--color-overdue); }
+  .btn-danger:hover { background: #7f0d11; }
+  .link { text-decoration: underline; text-decoration-thickness: 1px; }
+  .link:hover { text-decoration-thickness: 3px; }
+  /* Days the law doesn't count: hatched, as on a wall planner. */
+  .hatch { background-image: repeating-linear-gradient(135deg, var(--color-line) 0 2px, transparent 2px 6px); }
+  .font-sign { font-weight: 700; }
+  .tnum { font-variant-numeric: tabular-nums; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}
+@media print {
+  html { background: #fff; font-size: 10.5pt; }
+  .no-print { display: none !important; }
+  .avoid-break { break-inside: avoid; }
+}

@@ -1,0 +1,1442 @@
+[
+ {
+  "text": "can smell gas in the kitchen really strong since this morning, got the windows open and the kids are outside with me. what do i do",
+  "label": "emergency"
+ },
+ {
+  "text": "Voicemail. Hi, erm, it's about the flat. There's this smell, like rotten eggs, been coming from behind the cooker since last night, and I've got a bit of a headache, and I just thought somebody should know. Okay. Bye.",
+  "label": "emergency"
+ },
+ {
+  "text": "CO alarm in the hallway has been going off for an hour. Baby is asleep upstairs. Boiler is in the cupboard next to the nursery. Please send someone NOW",
+  "label": "emergency"
+ },
+ {
+  "text": "Officer note: tenant (84, uses frame) reports sleeping in her coat for 3 nights, boiler dead since Sunday, hands blue when I visited. Room temp 9C on my thermometer. No heaters provided.",
+  "label": "emergency"
+ },
+ {
+  "text": "the thing on the wall by the bed keeps buzzing and goes warm to touch, kinda smells like burning plastic. my daughter plays right next to it",
+  "label": "emergency"
+ },
+ {
+  "text": "no water at all in the whole flat since yesterday teatime. no toilet flush, nothing. two kids and my mum who has dementia lives with us",
+  "label": "emergency"
+ },
+ {
+  "text": "Contractor note: attended comms riser, found live conductors exposed where cover plate missing, accessible from corridor floor. Tape applied, isolated at board. Recommend full rewire check urgently.",
+  "label": "emergency"
+ },
+ {
+  "text": "my front door wont lock anymore, the frame is split where somebody kicked it, can push it open with one finger. I live alone and I'm scared",
+  "label": "emergency"
+ },
+ {
+  "text": "Water coming through the light fitting in the bathroom from the flat above. Light still on at the switch. Drips are landing on the pull cord. Dont want to touch anything",
+  "label": "emergency"
+ },
+ {
+  "text": "heating been off 5 days now and its freezing, my nan is 91 and she hasnt got out of bed since friday, she's shivering and bit confused",
+  "label": "emergency"
+ },
+ {
+  "text": "Support worker here. My client has COPD and the bedroom wall is black with mould floor to ceiling, she's been coughing up and using the inhaler every hour. Her chest has got worse since the wet got in.",
+  "label": "emergency"
+ },
+ {
+  "text": "smoke alarm in our flat just chirps then went dead, theres no other one, we've got a toddler and I smoke detector dead cant sleep scared of fire",
+  "label": "emergency"
+ },
+ {
+  "text": "Sewage is coming up through the shower tray and the floor drain in the bathroom, brown water all over, smells awful. 3 kids live here. Toilet wont flush either",
+  "label": "emergency"
+ },
+ {
+  "text": "neibour here. the old lady next door has had her door hanging off the hinges since the break in. she's 88. anyone can walk in. can someone please board it up today",
+  "label": "emergency"
+ },
+ {
+  "text": "the ceiling in the bedroom has sagged down like a hammock and theres a new crack going across it that wasnt there yesterday, water was leaking from upstairs. my baby's cot is under it",
+  "label": "emergency"
+ },
+ {
+  "text": "socket in the living room sparked and there's a black scorch mark round it. smells burnt. its right at kid height. i have switched it off at the wall but its still hot",
+  "label": "emergency"
+ },
+ {
+  "text": "I am pregnant and 8 months and the boiler has broken and its minus 2 outside. no hot water no heating. dr said keep warm. please help its been 3 days",
+  "label": "emergency"
+ },
+ {
+  "text": "Housing officer visit note. Tenant has cystic fibrosis. Black mould across bedroom and living room walls, spores visible. Tenant coughing during visit, says breathing worse past fortnight. Previous reports unresolved.",
+  "label": "emergency"
+ },
+ {
+  "text": "hello this is about my flat, the gas man came and said he smelt gas at the meter outside and capped it, now i have no cooking or hot water but he said the pipe is leaking, is somebody coming",
+  "label": "emergency"
+ },
+ {
+  "text": "Chimney stack has gone leaning, I can see a gap between it and the roof, bricks have dropped in the garden overnight. Kids play out the back. Its really scary please come",
+  "label": "emergency"
+ },
+ {
+  "text": "toilet and the only bathroom is blocked and sewage backing up in bath. been like this two days. we have no other toilet. my son has crohns and is really poorly with it",
+  "label": "emergency"
+ },
+ {
+  "text": "Alarm on the carbon monoxide detector went off twice last night and I felt sick and dizzy and so did my husband. We slept at his sisters. Boiler is old and makes a popping noise",
+  "label": "emergency"
+ },
+ {
+  "text": "the electrics in the kitchen are hanging out of the wall where the old cooker was removed. wires with no covering. my 3 year old keeps going near it",
+  "label": "emergency"
+ },
+ {
+  "text": "No heating or hot water in sheltered scheme for 4 days, temp inside 11 degrees. Residents are all elderly, 2 on oxygen. Scheme manager asking for urgent boiler engineer, temporary heaters needed same day",
+  "label": "emergency"
+ },
+ {
+  "text": "balcony floor has gone soft and one of the boards fell through when I stood on it. its 4th floor. my little boy goes out there all the time. cant stop him",
+  "label": "emergency"
+ },
+ {
+  "text": "Contractor: Found gas hob connection loose, strong smell of gas on entry, isolated supply at the emergency control valve and left tenant with note. Gas Safe report to follow. Property not safe to use cooker.",
+  "label": "emergency"
+ },
+ {
+  "text": "mold is everywhere in my sons room and he has asthma and was in hospital on tuesday with it. the doctor wrote a letter saying its the damp. I can send it",
+  "label": "emergency"
+ },
+ {
+  "text": "Dear landlord my english not so good. The water coming in the electric box in the hallway when raining. I afraid it make fire. Is very wet the box inside. Please come",
+  "label": "emergency"
+ },
+ {
+  "text": "wateres leaking from the pipe above the fuse box and the box is makeing a cracking noise. Ive turned the mains off, now we have no electric and my husband is on oxygen at night",
+  "label": "emergency"
+ },
+ {
+  "text": "Back door has been smashed open since the weekend, was a burglary, lock mechanism destroyed and frame split so it wont close. Just got a bit of wood against it. Female alone with a baby. Please fix today",
+  "label": "emergency"
+ },
+ {
+  "text": "fire door on the landing wont close, it's been wedged and the closer arm has snapped, and the stairwell escape light is out too. there's a wheelchair user on the 2nd floor who relies on that stair",
+  "label": "emergency"
+ },
+ {
+  "text": "No water coming from any tap since 6am. Neighbours have it fine, so its something to do with our stopcock or the pipe. Disabled husband needs to wash and take meds, we have no drinking water at all",
+  "label": "emergency"
+ },
+ {
+  "text": "Can I just say the radiators are stone cold and the thermometer says 8 in the living room. Im on chemo and they said keep warm. Its been a week and I have reported it twice",
+  "label": "emergency"
+ },
+ {
+  "text": "Ok so my flat is boiling, 34 degrees in the bedroom, the heating is stuck on full because the thermostat valve is jammed and cant be turned off. My mum is 79 with heart failure and she's very dizzy and not drinking",
+  "label": "emergency"
+ },
+ {
+  "text": "There's a smell of gas in the stairwell near the meter cupboard, the whole block can smell it. A couple of residents have said they feel lightheaded. National Gas hasn't been called yet I'm ringing you first",
+  "label": "emergency"
+ },
+ {
+  "text": "water pouring through the kitchen ceiling light, the bulb popped and now theres a burning smell, flat above has a burst pipe i think. kids are home",
+  "label": "emergency"
+ },
+ {
+  "text": "toilet pan cracked in half and leaking, thats our only toilet and nothing to replace. we have a newborn and I'm recovering from a c section so cant be using buckets",
+  "label": "emergency"
+ },
+ {
+  "text": "Noted: tenant says he has been sleeping in his clothes and his coat since heating failed, he is 78, lives alone, has had two falls this month. Visited 4pm and house was dark and very cold. Raised as urgent.",
+  "label": "emergency"
+ },
+ {
+  "text": "someone forced the communal door entry and the lock on our front door is broken, the barrel is hanging out the door. Theres a man hanging round the stairs. Please I need it secure tonight",
+  "label": "emergency"
+ },
+ {
+  "text": "A huge crack has opened across the gable wall of our end terrace since the heavy rain, you can see daylight through it. Its getting wider every day. We are frightened to sleep in the back bedroom.",
+  "label": "emergency"
+ },
+ {
+  "text": "my little girl has a heart condition and she's been wheezy, the walls in her room are covered in wet and black spots dripping with water, doc says she should not be around it",
+  "label": "emergency"
+ },
+ {
+  "text": "been smelling gas on and off by the hob for days and just rang it in, think its the pipe at the back. i didnt use the cooker today",
+  "label": "emergency"
+ },
+ {
+  "text": "Contractor's note. Attended no heating. Boiler lockout, cannot restart, flue blocked, CO reading 120ppm at boiler room door. Switched off and warned tenants. Needs same day action.",
+  "label": "emergency"
+ },
+ {
+  "text": "The washing machine overflow is coming through the floor light below and the electrics have tripped and burning smell. lady downstairs has no power, she's 82 and on a stairlift",
+  "label": "emergency"
+ },
+ {
+  "text": "hi it's the care agency, our client has no smoke alarm - landlord took the old one off during the redecoration and never put it back. she has dementia and leaves the cooker on. Please can it be replaced today",
+  "label": "emergency"
+ },
+ {
+  "text": "The stairs have no handrail and the 4th step from the top just collapsed under my dad, he is 80 and had a bad fall and is now in hospital. We can't get him back up to the bedroom. The stairs are still broken",
+  "label": "emergency"
+ },
+ {
+  "text": "One of the roof tiles slid off and there's a hole in the roof right above my babys cot, rain is coming straight down into the room. Ive moved the cot but its pouring in",
+  "label": "emergency"
+ },
+ {
+  "text": "lot of rats in the kitchen, ran across the toddler's high chair, droppings on the worktop and the food. found them gnawing through the cupboard. we have a 9 month old and a 2 year old. there is a gap behind the sink you can put your arm through",
+  "label": "emergency"
+ },
+ {
+  "text": "gas fire in my lounge keeps going yellow and there's black soot on the wall above, I have a headache every evening when it is on, and so does my daughter",
+  "label": "emergency"
+ },
+ {
+  "text": "Hello. I live on the 6th floor. The window in my son's room is broken and cannot lock and the glass is cracked right across. It is open fully and he is 3 years old and he can climb. Please close it today",
+  "label": "emergency"
+ },
+ {
+  "text": "electric shower in the bathroom cracked casing and water getting inside and it gives me small shocks when I touch the switch. My daughter uses it every night too",
+  "label": "emergency"
+ },
+ {
+  "text": "Heating has not worked for 6 days and the council flat has frost on the INSIDE of the window. I have asthma and my chest is bad, been on antibiotics. Please send engineer",
+  "label": "emergency"
+ },
+ {
+  "text": "urgent. flooding from the pipe that burst under the sink, water is running across the floor to the electric plug sockets, I turned off the stopcock but it wont turn fully. 2 children here",
+  "label": "emergency"
+ },
+ {
+  "text": "Neighbour reporting. The next door flat has been without any running water for nearly 3 days, a man with learning difficulties lives there alone and has stopped answering the door. I am worried about him.",
+  "label": "emergency"
+ },
+ {
+  "text": "the lift is not the problem its the stairs, the whole landing balcony railing has come away at the end and swings, theres a 5 floor drop. toddlers live on this landing",
+  "label": "emergency"
+ },
+ {
+  "text": "Voicemail transcript. Hello hello, it's Mrs, erm, I'm on the ground floor, and my bathroom ceiling, well it came down this morning, a big lump of it, and it just missed me, and there's more bulging, and I can see the wet bits, it's all hanging. Can someone come please.",
+  "label": "emergency"
+ },
+ {
+  "text": "No lights, no power sockets working in half the house since an electrician tinkered with the box, and the consumer unit cover is off showing the bare connections. there are three small kids in this house",
+  "label": "emergency"
+ },
+ {
+  "text": "cooker has no flame guard and gas ring will not turn off fully, it hisses, smells of gas when its off. Told the gas people they said it's you lot who have to fix it. Elderly father lives here with me",
+  "label": "emergency"
+ },
+ {
+  "text": "my flat is freezing since the boiler has gone. its been -3 at night. i have a 6 month old and he feels cold and ive been taking him to my mums. theyve told me 'next available appointment 3 weeks'",
+  "label": "emergency"
+ },
+ {
+  "text": "nan's been sleeping in her coat and says the house just wont warm up, hasnt had the heating since the boiler made a bang on tuesday",
+  "label": "emergency"
+ },
+ {
+  "text": "Social worker. Visited a family today: the single bedroom shared by mum and 2 children under 4 has mould over every wall and the baby has a rattly chest, GP involved. Mother says landlord has not responded for months. Child health concern, please prioritise.",
+  "label": "emergency"
+ },
+ {
+  "text": "theres a funny smell in the cupboard where the boiler is, a bit like eggs, and my eyes are stinging a bit. probably nothing. just thought id say",
+  "label": "emergency"
+ },
+ {
+  "text": "the plug sockets behind the sofa are melted a little bit and smell like a hot iron. my grandson is 2 and is into everything",
+  "label": "emergency"
+ },
+ {
+  "text": "Hi we have been without a toilet for 3 days, the pan came off the floor and the waste pipe is leaking onto the floor, and I can't use the one next door because he is away. I am diabetic and i must use it a lot.",
+  "label": "emergency"
+ },
+ {
+  "text": "Housing officer note: Door entry to block compromised (mag lock fails), ground floor flat front door damaged by previous break-in, patched with ply. Resident is a 70 year old woman who was the victim of the burglary. Needs proper door and lock.",
+  "label": "emergency"
+ },
+ {
+  "text": "My flat is full of fumes when I use the boiler, a yellow flame and sooty stain round it, and the alarm just keep beeping on and off, I feel sick in the morning. Please not later today I need now",
+  "label": "emergency"
+ },
+ {
+  "text": "water has stopped, the main from the street not working, whole block 12 flats, no water since last night, there are babies and old people here. someone said you were on it but nobody has turned up",
+  "label": "emergency"
+ },
+ {
+  "text": "Contractor feedback: roof void inspection shows main purlin cracked and sagging, ceiling plaster bowing in bedroom below. Recommend vacate bedroom and prop immediately. Tenant informed. Structural engineer needed urgently.",
+  "label": "emergency"
+ },
+ {
+  "text": "lights flicker and the fuse box hums really loud and is hot, I can smell hot plastic every time the oven goes on. its in the hall right by the kids bedroom doors",
+  "label": "emergency"
+ },
+ {
+  "text": "The cold is unbearable. 7 degrees in the bedroom, boiler has packed in AGAIN. my husband has MS and cant move himself and shakes with cold. Please for gods sake send someone",
+  "label": "emergency"
+ },
+ {
+  "text": "mother in law lives upstairs and has no heating since the 1st, she has dementia and wont tell us when she's cold, I found her in bed with two coats on and her hands were ice",
+  "label": "emergency"
+ },
+ {
+  "text": "tenant called from the car park because her flat has been flooded with sewage from the manhole outside, it's backed up into the hall and kitchen and she has a 4 month old baby and has nowhere else to go",
+  "label": "emergency"
+ },
+ {
+  "text": "The front door has no working lock at all, key snapped in it two days ago and the locksmith had to drill it, you can open it with a push. I work nights and my wife is alone with the baby.",
+  "label": "emergency"
+ },
+ {
+  "text": "Boiler house report: Communal heating plant failed overnight. 40 flats. Outside temp 1C. Includes residents over 80 and one with a newborn. Engineers say 48 hours minimum. Request emergency temporary heaters now.",
+  "label": "emergency"
+ },
+ {
+  "text": "mould is that bad in my bedroom wall I can wipe it off and it is wet underneath, and my lungs hurt when I wake, I have been using my blue inhaler twice a night since Christmas. I'm asthmatic",
+  "label": "emergency"
+ },
+ {
+  "text": "The cooker gas pipe came loose when the engineer moved it. Smell of gas is gone now but pipe still just pushed on. Is it ok to use?",
+  "label": "emergency"
+ },
+ {
+  "text": "Hello I am the mother of a boy with epilepsy. The room is very very hot because the windows do not open, they are painted shut and broken. He had a fit yesterday in the heat. It is 35 inside. The window man must come",
+  "label": "emergency"
+ },
+ {
+  "text": "Both smoke detectors in the flat have been removed during the works and not put back, gas hob too, I have a toddler and I'm worried sick about it",
+  "label": "emergency"
+ },
+ {
+  "text": "bathroom ceiling has water bubbling through and dripping around the light and extractor fan, the switch has been popping and sparking. I dont dare use the light",
+  "label": "emergency"
+ },
+ {
+  "text": "my toilet is overflowing with poo from the pipe outside, its coming up in the bath and sink. we are 5 in the house including a baby. its in the kitchen too. been 24 hours already",
+  "label": "emergency"
+ },
+ {
+  "text": "No boiler since Saturday. The lady at 14 is 86 and I just took her a hot water bottle but I'm not sure about her, she is so cold and she is not herself. I'm her neighbour",
+  "label": "emergency"
+ },
+ {
+  "text": "hallway ceiling fell in last night after the leak, a whole section about a metre square, landed on the floor where my little boy sleeps on the sofa bed. thank god he was in my room. more is hanging down",
+  "label": "emergency"
+ },
+ {
+  "text": "Carbon monoxide: detector on the landing went off with 'CO' on display. Opened windows and left. Fire brigade attended and told us to ring the landlord, they turned boiler off. We have no heating or hot water now and no one is coming.",
+  "label": "emergency"
+ },
+ {
+  "text": "Patio door broken, glass shattered after attempted break in, held shut with tape. ground floor. i have a newborn and they know where we live. please come and fix tonight if you can.",
+  "label": "emergency"
+ },
+ {
+  "text": "pipe burst in the loft, water is pouring through ceiling light in the landing, whole landing light is sparking. We've turned off the water but the sparks are still coming. Need electrician and plumber",
+  "label": "emergency"
+ },
+ {
+  "text": "Resident with Parkinson's, lives alone, bannister has detached at the top of the stairs and the top step has pulled away from the stringer. He fell on Thursday and bruised his ribs. Carer wont use the stairs with him any more",
+  "label": "emergency"
+ },
+ {
+  "text": "the hot plate is stuck on and I can't turn off the gas supply at the wall as the tap is seized. the pilot keeps clicking and I can smell it a bit. i'm 76",
+  "label": "emergency"
+ },
+ {
+  "text": "My daughter is 3 and has been having nosebleeds and a cough and the doc said its the mold. the whole bathroom and landing ceiling is wet and black. I've been asking since august.",
+  "label": "emergency"
+ },
+ {
+  "text": "housing officer: tenant reports toilet/bathroom out of use 2 days, soil pipe cracked at first floor, foul smelling waste running down the wall into the kitchen. Tenant has MS. Same-day drainage contractor requested.",
+  "label": "emergency"
+ },
+ {
+  "text": "all the water in the flat has gone brown then stopped completly, taps just splutter. Its been like this since this morning. I have a kidney condition and need to drink and wash loads",
+  "label": "emergency"
+ },
+ {
+  "text": "Contractor note - Called to loose wiring. On site found the junction box lid missing, live wires bare in the box in the corridor ceiling, a child's toy had been pushed up there. Made safe temporarily, needs rewire.",
+  "label": "emergency"
+ },
+ {
+  "text": "We have no hot water and no heating and the engineer said the flue is cracked and dangerous and he turned it off with a red sticker, that was 4 days ago and the cold is awful for my mother, who is 82",
+  "label": "emergency"
+ },
+ {
+  "text": "Hi I live in the block and the smoke alarms on our landing have been dead for months and now the escape door at the bottom of the stairs is chained shut by the contractors. There is no way out except past the bins fire. Please",
+  "label": "emergency"
+ },
+ {
+  "text": "the extension lead in the kitchen is the only socket that works, the rest tripped and the wall sockets are cracked and black. I have a cpap machine for my sleep apnoea and the power keeps going off",
+  "label": "emergency"
+ },
+ {
+  "text": "I got a note through the door saying work was done on my gas, but ever since I smell something faint like rotten eggs in the hallway. I said it to the man but he said it's fine. I'd feel better if someone looked again",
+  "label": "emergency"
+ },
+ {
+  "text": "my flat has been broken into twice and the window latch is snapped on the bedroom and the letterbox is torn, its first floor and i have a young child who is really scared. i have not slept for a week",
+  "label": "emergency"
+ },
+ {
+  "text": "damp patch on the bedroom ceiling is now dripping brown water onto my pillow, and the wall plaster has bulged out like a belly and a bit cracked. have moved my 4yo out of the room",
+  "label": "emergency"
+ },
+ {
+  "text": "Report from nurse: patient on home oxygen concentrator, whose electric supply is unreliable because of landlord-owned consumer unit failing and tripping several times a day. Risk to life if power cuts out overnight.",
+  "label": "emergency"
+ },
+ {
+  "text": "the whole building's lift is out and heating is out and my mum is 90 and has been in the flat since saturday without heating or food delivery because the stairs are too hard. temp on the thermometer is 10",
+  "label": "emergency"
+ },
+ {
+  "text": "flat above flooded, now water is dripping out of my light fittings and the smoke alarm on the ceiling. I turned off the electric at the box. 2 children and I are in the dark.",
+  "label": "emergency"
+ },
+ {
+  "text": "Neighbour pest note: rats seen in the communal bin store and burrows by the main door, and now one has come into flat 3 where there's a baby, and chewed through the baby's cot mattress cover. The tenant is distraught",
+  "label": "emergency"
+ },
+ {
+  "text": "the wall at the back of the garden has fallen on its side and landed on the shed, the rest of the wall is leaning right over the path where the kids go to school. please come cordon it off",
+  "label": "emergency"
+ },
+ {
+  "text": "Our cooker has stopped, but weirder, the gas meter is hissing and I can smell it by the pipe at the bottom of the stairs. I phoned the gas emergency number but they said its your pipe not theirs",
+  "label": "emergency"
+ },
+ {
+  "text": "my son is autistic and likes to touch plugs and the sockets in his room have cracked faceplates and the metal is showing and I can see the wire. he has already got a shock once last month.",
+  "label": "emergency"
+ },
+ {
+  "text": "It is january, we have had no heating and no hot water for 2 days, and the engineer said part was on order. I am 7 months pregnant and my other kid has bronchiolitis. Anything you could do to put in temporary heaters please",
+  "label": "emergency"
+ },
+ {
+  "text": "Entry note: Called at flat 22. Tenant not coping, no heating, sleeping on settee under coats. 71 yrs. Heart condition. Offered heater, lacks electric top-up. Escalated as emergency.",
+  "label": "emergency"
+ },
+ {
+  "text": "honestly the only thing i can say is that the toilet isn't there. the floor under it rotted and it fell through into the room below, that bathroom is now a hole. no other toilet",
+  "label": "emergency"
+ },
+ {
+  "text": "We keep getting dizzy and have headaches whenever we light the fire and no one gets them at work or outside, my husband is thinking its carbon monoxide, we got no alarm in the house to check it",
+  "label": "emergency"
+ },
+ {
+  "text": "hello its about our gas boiler its leaking water down the wall into the electrics cupboard and there's a stink of burning from the meter box in the hall",
+  "label": "emergency"
+ },
+ {
+  "text": "My bedroom ceiling just collapsed. A whole section just came down while I was sleeping and I was hit on the arm. There is a lot of debris and wet plaster with big cracks across the rest of the ceiling and I'm afraid to go back in",
+  "label": "emergency"
+ },
+ {
+  "text": "i cant lock the front door, the handle came off in my hand and the latch is jammed open. It's 2 am and i just got back. there is nobody else here, I'm 19 and alone",
+  "label": "emergency"
+ },
+ {
+  "text": "Pensioner here, no heat since Tuesday, we have little electric heater but it blows the fuse and the trip is hot. the cold's bad on my arthritis and now my chest is tight",
+  "label": "emergency"
+ },
+ {
+  "text": "Drain collapsed in garden and sewage is bubbling up around the back door and entering the kitchen through the threshold. Smells dreadful. Two toddlers and a baby in the house.",
+  "label": "emergency"
+ },
+ {
+  "text": "the house is full of black mould, every wall, and I have had a pneumonia diagnosis twice this winter. The consultant has written to you twice. nobody has been out",
+  "label": "emergency"
+ },
+ {
+  "text": "Contractor: removed boiler for replacement, found asbestos-like board loose and crumbling above kitchen, plus gas pipe cut open and capped with rag only. Tenant with toddler told to stay out of room. Needs specialist to attend today.",
+  "label": "emergency"
+ },
+ {
+  "text": "heating is not working, but also my mum has died and I'm 16 and I am looking after my little brother, he's 3 and has a cold and it is so cold in here, and I dont know who else to ask",
+  "label": "emergency"
+ },
+ {
+  "text": "HELLO! no water in the building. There is a pipe leaking through the ceiling at the stairs and flooding the electric meter room too, the meter box is wet and fizzing a bit. The fire brigade was out earlier but just left.",
+  "label": "emergency"
+ },
+ {
+  "text": "My husband has been out of his mind with cold since the boiler stopped on Monday. He had a stroke last year and cant move well, and he is not able to warm up. Heaters we bought just trip the power. Can someone please do something today",
+  "label": "emergency"
+ },
+ {
+  "text": "strong gas smell in my bin cupboard and by the outside meter. I can hear a hiss. I've told the neighbours to stay out of there. calling you as well as the gas line",
+  "label": "emergency"
+ },
+ {
+  "text": "smoke alarm is not on the ceiling, was taken off by the decorator. I live with my elderly dad who is partially sighted and uses candles in power cuts. I am so worried about a fire tonight",
+  "label": "emergency"
+ },
+ {
+  "text": "mould has come back on the bedroom wall by the window, about the size of a door now and spreading. we do wipe it, my son is 9 and no health problems but the room smells musty",
+  "label": "significant"
+ },
+ {
+  "text": "Housing officer note: Damp inspection at flat 9. Black mould across external wall of main bedroom, approx 2m x 1m, caused by failed gutter and penetrating damp. No vulnerable occupants. Gutter repair and mould wash required.",
+  "label": "significant"
+ },
+ {
+  "text": "the boiler only heats the radiator in the hall, the living room and bedrooms stay cold even when its on full. we're warm enough with jumpers on but it isn't right. it's been a month",
+  "label": "significant"
+ },
+ {
+  "text": "The back bedroom window wont close properly, big gap and draught, the sash cord has snapped. Its been getting colder. We're both in our thirties and fine but the room is freezing at night.",
+  "label": "significant"
+ },
+ {
+  "text": "carpet on the top of the stairs is loose and it has ruckled up, I nearly went down twice. Im not elderly but it does need doing before somebody does fall",
+  "label": "significant"
+ },
+ {
+  "text": "Contractor note: balcony handrail has corroded at base post, moves approx 20mm under load. Not at risk of failure imminently but needs replacing within weeks. Recommend barrier tape and replacement.",
+  "label": "significant"
+ },
+ {
+  "text": "ceiling in the living room has a patch the size of a dinner plate where plaster looks like its hanging, it was fine until the leak last month. Not fallen yet but it sags a few cm",
+  "label": "significant"
+ },
+ {
+  "text": "slow draining sink and bath, both. plumber came 3 times and it keeps blocking. whole waste smells and the kitchen floor is always damp round the base. Been 2 months now",
+  "label": "significant"
+ },
+ {
+  "text": "mice in the kitchen over the last 3 weeks, we see them most nights and can hear them in the walls. we're clean as anything. think they come in from the broken air brick. no kids here.",
+  "label": "significant"
+ },
+ {
+  "text": "The bin store door at the block does not close properly and its overflowing, loads of flies and ive seen rats about. Lived here 6 years and it has got worse. Flats nearby have kids",
+  "label": "significant"
+ },
+ {
+  "text": "One of our two toilets has not flushed in a week because of a cracked cistern but the other works, so its not so urgent but it is a pain with a household of 5",
+  "label": "significant"
+ },
+ {
+  "text": "The shared kitchen on the 3rd floor of our supported housing scheme has had a broken extractor and wet floor for weeks, with fungus growing on the ceiling. Residents are fed up and keep reporting",
+  "label": "significant"
+ },
+ {
+  "text": "loose live looking cable hanging from the porch light, its out of reach and not touching anything but its hanging by one screw. not sure whether its a worry",
+  "label": "significant"
+ },
+ {
+  "text": "Tenant says the shower has no hot water and only trickles cold. there is a second bath but its a faff. we have both heating and hot water otherwise.",
+  "label": "significant"
+ },
+ {
+  "text": "There's a leak under the kitchen sink dripping into a bowl. It drips all day. the cupboard base is swelling and a bit soft and there's a smell. no electrics close to it",
+  "label": "significant"
+ },
+ {
+  "text": "rot in the floorboards near the back door. one board flexed when my husband stood on it. We now step around it. house is old but we think it needs sorting soon before somebody goes through.",
+  "label": "significant"
+ },
+ {
+  "text": "Damp is coming up the wall in the hallway about a foot high, bubbling the paint with salts and wet to touch after rain. Its been going 18 months and wallpaper now peeling. Kids bedrooms are on the other side but ok so far.",
+  "label": "significant"
+ },
+ {
+  "text": "the front door is sticking and I can only lock it by slamming hard, the frame has swollen. I can still lock it but takes a few goes. would be good to have a look before winter.",
+  "label": "significant"
+ },
+ {
+  "text": "Hello! the heating comes on fine but one radiator in the lounge wont get hot and the other one only gets warm at the top, the whole room is a bit cold. I am 55 and generally healthy. Not urgent but wanted it noted",
+  "label": "significant"
+ },
+ {
+  "text": "Report from neighbour: the slabs on the shared path are lifting with tree roots and one has a 4cm lip. Several older residents use it with sticks. No one has fallen yet but it's close",
+  "label": "significant"
+ },
+ {
+  "text": "external wall by the back door has a crack running diagonally about 1m long, you can fit a pound coin in it. It was hairline last winter. We have lived here 9 years. Fairly sure it should be checked",
+  "label": "significant"
+ },
+ {
+  "text": "Contractor: Smoke alarm in hall operational. Heat detector in kitchen not responding to test. Replacement needed but single detector missing, and others working. No other fire issues noted. Tenant adult only.",
+  "label": "significant"
+ },
+ {
+  "text": "the extractor fan in the bathroom just doesn't do anything any more and so the ceiling has got condensation and black speckles over a large patch, the whole room gets damp. I'm 40 and healthy, nobody ill",
+  "label": "significant"
+ },
+ {
+  "text": "Please can someone look at our window locks, two of the downstairs ones dont work and one of the bedrooms. Backs onto a alley. We have not been burgled but a neighbour was",
+  "label": "significant"
+ },
+ {
+  "text": "it is getting chilly and the radiators in the bedrooms just stay lukewarm, gets 15 degrees in the morning. We have no vulnerable people but we do have a 7 year old. heating engineer came and said the system needs balancing",
+  "label": "significant"
+ },
+ {
+  "text": "Rotten fascia and soffit on the side of the house with a part hanging down about 20cm. Hasn't fallen yet. Could drop on someone passing at the side gate.",
+  "label": "significant"
+ },
+ {
+  "text": "The wooden steps at the back that go to the garden are rotten on one side and wobble. I have been using the other side. Nobody here has mobility issues but it needs changing",
+  "label": "significant"
+ },
+ {
+  "text": "Our communal hall light and emergency lighting have been out for over a month on the 2nd floor. Its really dark and I trip on the stairs. have a torch. There are 2 elderly residents using the same stair",
+  "label": "significant"
+ },
+ {
+  "text": "Wasps nest in the loft eaves, in and out all summer. we have the 3 year old and it's above her room. No stings so far. Could someone have it removed. Also bits of ceiling in her room turning brown.",
+  "label": "significant"
+ },
+ {
+  "text": "tenant (45, no health issues) reports mould on three bedroom walls and ceiling corners, spreading over 6 months. Windows single glazed and wet each morning. Thermal imaging suggests cold bridge. Plan insulation/vent works and mould treat.",
+  "label": "significant"
+ },
+ {
+  "text": "the shower seal is leaking so water gets under the bath panel and into the room below, a stain appeared on their ceiling. we're taking short showers. both of us are fit and well",
+  "label": "significant"
+ },
+ {
+  "text": "Boiler keeps cutting out every two days, we have to go to the cupboard and reset it by pressing the button. Heating works afterwards. Its a pain. Gets cold in the evening when it cuts out.",
+  "label": "significant"
+ },
+ {
+  "text": "the glass in the front door has a crack across it and a chip, I'm worried it'll go. Not broken yet. It's a low pane near the floor and I've got a toddler who kicks the door",
+  "label": "significant"
+ },
+ {
+  "text": "Drains outside the back are backing up whenever it rains hard, water pools in the yard and gets to the back door step, the outside drain has had a smell. Never got in the house yet but nearly.",
+  "label": "significant"
+ },
+ {
+  "text": "Hello. The old chimney flue in the lounge is not used but crumbling bricks falling down it in to the fire grate with soot and the odd bit of mortar. Could someone look at the chimney outside too, it has a lean on it but not much",
+  "label": "significant"
+ },
+ {
+  "text": "Council tenant, can't get the kitchen cupboard drawers to shut. there's a blocked, smelly kitchen waste pipe and sink only drains very slowly for two weeks now. We use the bath instead to wash up. Our family has 3 teenagers",
+  "label": "significant"
+ },
+ {
+  "text": "There's no working handrail on the communal stairs after the old one was removed during the works, just brackets. I'm in my 60s and I hold the wall. Scared to fall",
+  "label": "significant"
+ },
+ {
+  "text": "My landlord was supposed to fix the hole in the bathroom floor where the pipe goes through. Rats are coming in. I've stuffed in wire wool but they eat it. Not many yet, a couple a week",
+  "label": "significant"
+ },
+ {
+  "text": "bedroom wall is wet from a leaking downpipe outside, there's a damp bloom on the wallpaper the size of a tv. Mould smell. No one in the room has health issues. Would like gutter and plaster sorted soon",
+  "label": "significant"
+ },
+ {
+  "text": "Temperature in my flat peaks at 29 degrees all through the summer, because the roof void insulation was removed and the bedroom has Velux windows which won't open. We are healthy but struggling to sleep",
+  "label": "significant"
+ },
+ {
+  "text": "Gas cooker's ignition is faulty - hob lights fine with a match, no smell of gas at all, i checked. just that the hob clicker does not work and the oven is OK. need a gas engineer to fix someday",
+  "label": "significant"
+ },
+ {
+  "text": "Social worker note: Resident reports roof leak that comes in at window in one bedroom. Damp patch of 30cm on the wall, mould speckles. Not been used as bedroom. Child on the autistic spectrum uses the next room. No respiratory issues recorded.",
+  "label": "significant"
+ },
+ {
+  "text": "mould in the shower room has been growing in the corners and around the window, a lot and not only in the sealant, we scrub it but it comes back in a few days. I have a bad chest sometimes but nothing serious at the moment",
+  "label": "significant"
+ },
+ {
+  "text": "outside light is hanging off at the porch and the live wire is inside the broken casing, I switched off the switch. there is no chance of the kids getting to it because its high. I was just told by the electrician to report it",
+  "label": "significant"
+ },
+ {
+  "text": "Voicemail, a bit muffled. Yes hi. Er, I've reported before. The tiles on the roof have slipped on the side, you can see them from the garden. Haven't had a leak yet but I think the wind will take them off. Could be coming down on to the path. Cheers.",
+  "label": "significant"
+ },
+ {
+  "text": "The communal stairwell window is smashed, cold coming in and glass on the ground floor. we can sweep. But the stair is cold at night and glass in the stairwell is a hazard to kids",
+  "label": "significant"
+ },
+ {
+  "text": "Housing officer note: Visited flat 31. Heating working in living room only. Bedroom radiator seized. Tenant 52, no health conditions, warm clothing, outdoor 8C. Raised repair; not emergency but must be done soon.",
+  "label": "significant"
+ },
+ {
+  "text": "My bathroom floor is sinking near the toilet and the vinyl is soft there. Smell of damp. its been leaking slowly from the toilet pan seal. Its still usable.",
+  "label": "significant"
+ },
+ {
+  "text": "We've got a lot of woodlice and silverfish and some mould in the lounge corner, the whole lounge wall feels wet. We think the DPC has failed. We don't have children. I am OK but it is making the flat smell",
+  "label": "significant"
+ },
+ {
+  "text": "The doors of the fire escape corridor stick when closing and don't fully latch. Residents aged 18-60 live here and no one has mobility issues. Smoke alarms in all flats work and have been tested.",
+  "label": "significant"
+ },
+ {
+  "text": "water tap in the bath gives a brown trickle, only cold. The hot has stopped, but the rest of the flat is fine. This has gone on for two weeks. We have to boil kettles. no kids",
+  "label": "significant"
+ },
+ {
+  "text": "there is a hole in my kitchen ceiling where the pipe boxing came away and I can see into the floor void, mice are using it as a motorway and I keep hearing them at night. Nobody has got ill",
+  "label": "significant"
+ },
+ {
+  "text": "Our kitchen floor has a leak from the dishwasher pipe that's built in and the floor is soft in a patch, tiles are lifting. Plumber says leaks from the building pipe. Nobody can fall through but it is noticeably deteriorating.",
+  "label": "significant"
+ },
+ {
+  "text": "Contractor visited. Roof valley gutter blocked, water overflowing into void, ceiling stain 40cm in the top flat bedroom. No sag. Both occupants adults, no health conditions. Cleaning and relining quote needed within 2 weeks.",
+  "label": "significant"
+ },
+ {
+  "text": "Extractor fan in the kitchen has died and the window doesnt open much. Black mould is spreading on the ceiling above the cooker and the tops of the cupboards. Its been a few months. We're all healthy but its gross and it's getting worse",
+  "label": "significant"
+ },
+ {
+  "text": "There are cracked and loose tiles on the roof above the bedroom, water gets through when it rains hard and leaves a stain. Not dripping. Have a bucket ready just in case. Adults only.",
+  "label": "significant"
+ },
+ {
+  "text": "heating works but the thermostat has gone and the boiler runs flat out, house is 27 degrees day and night and we cant adjust it. Both working age and ok but its not nice, cant sleep",
+  "label": "significant"
+ },
+ {
+  "text": "I tripped on the front path where a paving slab has sunk about 5cm and twisted my ankle slightly. Its the only way into the block. Please sort it before an older resident falls",
+  "label": "significant"
+ },
+ {
+  "text": "i live on the 2nd floor and the balcony door lock is broken, it can be opened from outside if you climb up the pipes. Not been tried so far. I have been using a wedge",
+  "label": "significant"
+ },
+ {
+  "text": "communal stair carpet frayed and snagging at the top landing. I'm fit but people carry shopping and pushchairs. someone will go over. Reported in August",
+  "label": "significant"
+ },
+ {
+  "text": "Leak from the roof coming down inside the airing cupboard wall. Wall is damp and tank lagging is wet. No electrics in the cupboard. We can still use the hot water. Plumber says it is the flashing.",
+  "label": "significant"
+ },
+ {
+  "text": "My kitchen has no extractor and I get a lot of black mould above the window in the corner. also bathroom has some. My landlord said open windows. I do. It still comes back and is on 3 walls now",
+  "label": "significant"
+ },
+ {
+  "text": "Contractor: Gutter at rear of block fallen on one side, hanging from a bracket above the entrance to the bin store. Low risk of falling right now but could drop on a passer-by in the wind. Please schedule within the fortnight.",
+  "label": "significant"
+ },
+ {
+  "text": "Housing officer: Property inspection found slow-draining and blocked foul drain at rear of house, effluent ponding in yard, shows no sign entering the home, but odour present in kitchen. Family of 4, no vulnerable. Raise high priority drain clear.",
+  "label": "significant"
+ },
+ {
+  "text": "there's black mould creeping up the baby gate side of the nursery. NOT bad, 2 small patches - I'm not panicking, baby is well and he is 2 and healthy. I just want someone to have a look",
+  "label": "significant"
+ },
+ {
+  "text": "fridge is leaking all over the kitchen floor - actually I think its water from the pipe behind it. Floor is wet most of the day. Mat gets soaked. Nothing electric is near the actual pipe but the socket is lower down",
+  "label": "significant"
+ },
+ {
+  "text": "the old lady in flat 4 told me the cold air comes through the gaps around her patio door, she's 80 and the flat is chilly but heating is on and the room is 17 degrees. She seems fine in herself. Can the door be re-sealed",
+  "label": "significant"
+ },
+ {
+  "text": "Pest control report: cockroach activity in a first floor flat, linked to gap round waste pipe under sink allowing entry from neighbouring property. Occupants adults, hygiene good. Treatment ongoing, proofing of gap needed within 15 days.",
+  "label": "significant"
+ },
+ {
+  "text": "tenant says the kitchen worktop has delaminated near the sink and swollen, with water getting in to the chipboard, and wood is going soft and gets black bits. I can't clean it any more. we use a chopping board",
+  "label": "significant"
+ },
+ {
+  "text": "my daughter's room gets very warm because the radiator pipe under the floor runs through it and you cant turn it down - lovely in winter but today its 30. she's 14 and fine. Can the valve be changed",
+  "label": "significant"
+ },
+ {
+  "text": "The back wall of the garden is leaning a bit and some of the bricks fall out when you push. It is shared with neighbours. Kids play there sometimes. Not collapsing but would be a worry soon.",
+  "label": "significant"
+ },
+ {
+  "text": "wet patch on the kitchen ceiling has been growing for a week, a dark ring now. It has no dripping or sagging so far. Flat above has got a bath that leaks I think. The light is not in that part",
+  "label": "significant"
+ },
+ {
+  "text": "We can't heat the main bedroom and the kids room, so we're all sleeping in the living room. The kids are 7 and 10 and healthy. The two radiators have no flow at all. Weather is going down to freezing next week.",
+  "label": "significant"
+ },
+ {
+  "text": "Hi, my toilet seat is cracked and the cistern lid is broken, and the flush handle snaps. The toilet still works if I lift the lid and flush by hand. Worth fixing as it keeps getting worse and the leaks run to the floor",
+  "label": "significant"
+ },
+ {
+  "text": "hello, mould on the windows and walls in the bedroom for months now, all over the cold wall and behind the wardrobe, the room smells of damp. We have done everything the leaflet says. It's mostly me in there, I'm 40",
+  "label": "significant"
+ },
+ {
+  "text": "Electrical inspection (EICR) shows the installation is at C2 - potentially dangerous. No visible damage. Tenant has been told to contact us. No risk of shock currently, but remedial work to board is needed.",
+  "label": "significant"
+ },
+ {
+  "text": "Block staircase tread has cracked at the front edge and chipped. Only the nosing, still solid. People have been tripping on it a bit but no one fell. Need to repair before the winter ice",
+  "label": "significant"
+ },
+ {
+  "text": "Voicemail left Tuesday: Hello, it's about the bathroom, it's the, the shower tray is cracked and it leaks into the kitchen below, there is a brown patch on the kitchen ceiling about as big as a pizza, and the sealant is mouldy. It's not an emergency, just it's been getting worse.",
+  "label": "significant"
+ },
+ {
+  "text": "ive noticed rotting wood on the window frames outside, you can poke a screwdriver right through the frame at the bottom, the window still shuts but drafts come in and a bit of damp around it. Would hate for the whole window to fall out.",
+  "label": "significant"
+ },
+ {
+  "text": "Heating engineer note: radiators in bedrooms 1 and 2 not heating due to sludge. Power flush needed. Living room and kitchen working. Occupants: couple, 30s. No emergency, schedule flush this fortnight.",
+  "label": "significant"
+ },
+ {
+  "text": "Flies and maggots are in the communal bin chute after weeks of not being cleaned - bin rooms are filthy and the smell goes into the flats on the lower floors. Many families on those floors. Please deep clean",
+  "label": "significant"
+ },
+ {
+  "text": "the old fuse box has a few cracked switches and smells of dust, nothing burning. my mate who is an electrician said it doesnt look good and needs replacing but isnt dangerous this minute",
+  "label": "significant"
+ },
+ {
+  "text": "damp coming through the party wall in the lounge and the paper is peeling and a green mould bloom in the corner. the room is the one we use the least. we are fine, no one ill, just not nice to look at and feel its going on",
+  "label": "significant"
+ },
+ {
+  "text": "There's a gap under my back door about 2 cm big and wind and leaves blow through. Rodents may come in as well, I've seen droppings behind the fridge. No sign of them in the cupboards. We don't have infants",
+  "label": "significant"
+ },
+ {
+  "text": "Concrete lintel above the garage door shows spalling and exposed rust. Not leaning. No other cracks. Garage is used by a resident for storage only. Surveyor says monitor and repair this quarter.",
+  "label": "significant"
+ },
+ {
+  "text": "the loft hatch is broken and the ceiling around it has a hole, cold air pours in. The bedroom below is bitterly cold at night even with the heating on. Temp is 12 or 13 on the thermometer in the morning. We are in our fifties and cope",
+  "label": "significant"
+ },
+ {
+  "text": "One of the lights in the communal hallway flickers and one of the sockets in the shared laundry has a crack and is wobbly. Looks old but nothing is exposed.",
+  "label": "significant"
+ },
+ {
+  "text": "Hello. We have a very small amount of mould on the shower tile grout and around the sealant, it looks like normal bathroom mould. But we want to know if the housing can come and reseal the bath",
+  "label": "significant"
+ },
+ {
+  "text": "ceiling above the bath is bulging with water, a plastic bag type of bubble you can see. Its from the flat above but it hasn't burst or dripped. Is something going to fall? I'm not sure",
+  "label": "significant"
+ },
+ {
+  "text": "Tenant reports sporadic loss of hot water when two taps are on. Cold water ok. Boiler gets error code. Heating OK. Engineer to visit. No vulnerable occupants. This is a repeat.",
+  "label": "significant"
+ },
+ {
+  "text": "Neighbour's tree overhangs and broken limbs have fallen onto our shed roof and branches leaning on the fence. The fence panel is flexing. The kids use the garden but not near the fence. Please can someone look at it",
+  "label": "significant"
+ },
+ {
+  "text": "The smell in our bathroom is awful. A drain gurgles whenever the neighbour flushes. Sometimes sewage smell comes through the bath plug hole. Doesn't back up, though. Three weeks of it and its making us feel sick sometimes.",
+  "label": "significant"
+ },
+ {
+  "text": "My window on the 3rd floor doesn't have a working restrictor and it opens right out. I have no children but my niece visits sometimes who is 4. Can it be fixed before she next visits? About 2 weeks time.",
+  "label": "significant"
+ },
+ {
+  "text": "Flood damage from last week's leak never got dried out. The skirting boards are now black and the carpet is mouldy underneath. We threw it away. Flat is smelly, tenant is a man in his forties with no medical issues",
+  "label": "significant"
+ },
+ {
+  "text": "The two radiators in the whole of the first floor of the house have gone cold, we've had bleeding and flushing done, plumber said the pump is on its way out. Our bedrooms are upstairs. Quite chilly",
+  "label": "significant"
+ },
+ {
+  "text": "concrete balcony has a lot of spalling and rust is showing through at the edge, bits of the concrete fall down to the garden below. Not too many. Would be good to have someone check before it gets worse. Used for drying clothes",
+  "label": "significant"
+ },
+ {
+  "text": "Contractor reports defective door closer on the entrance fire door to a block of flats - door sticks open, residents aged 25-60. FRA lists as medium priority. Smoke alarms operate in all flats. Please replace within 2 weeks.",
+  "label": "significant"
+ },
+ {
+  "text": "We have an infestation of fleas coming from under the floor in the flat. Mattress full of bites. Environmental health told us the landlord has to deal with the floor void. Everyone in the house is getting itchy and has sleep problems but no illness",
+  "label": "significant"
+ },
+ {
+  "text": "Neighbour's burst pipe has leaked into our bathroom wall and a patch of plaster and paint peeled off, wall remains wet. Leak is now fixed. Plaster is soft and moldy at the base of the wall and likely to be starting to rot the skirting",
+  "label": "significant"
+ },
+ {
+  "text": "After the wet weather the cellar floods and the water comes up through the floor in the hall, about 3cm, lasts for 2 days. Nothing electrical down there. The hall smells damp and the plaster is crumbling at the base",
+  "label": "significant"
+ },
+ {
+  "text": "the cooker hood vent falls off and drips grease on the hob, but the extractor fan is also blocked so the flat is greasy and moist and the kitchen walls are going black. I clean the walls weekly",
+  "label": "significant"
+ },
+ {
+  "text": "Old and worn lino in the kitchen has holes, and the floor beneath is rotten under the sink and the wood is going. I've put a board on top for safety. It is deteriorating. We are 2 adults and a teenager.",
+  "label": "significant"
+ },
+ {
+  "text": "My bedroom is cold and I'm 24 and I'm fine. The cold is just the walls, and no insulation. The mould is on the lower wall and I try to ventilate. The room is very wet to the touch. Could they come look",
+  "label": "significant"
+ },
+ {
+  "text": "Seen a wasp nest in the eaves and some ants in the kitchen, plus a few mice droppings. Not a serious infestation of any of them but a bit all together. Family of 4, children aged 10, 12. Would like pest visit.",
+  "label": "significant"
+ },
+ {
+  "text": "stair rail on the outside steps up to our house is wobbly and a bit rusty, one of the posts is loose at the base. The steps are not slippery. my wife uses a stick but is fine with the wall side.",
+  "label": "significant"
+ },
+ {
+  "text": "The sash window upstairs has a missing pane in a corner, covered in a bit of cardboard by me. Its cold and wet gets in on the sill, wall below is stained. Draughty. I'm 45 and well",
+  "label": "significant"
+ },
+ {
+  "text": "Water pressure is very weak in the flat and the hot tap can take up to 10 minutes to run warm. It's frustrating but washing is possible. We have a baby and need to heat water on the kettle at times",
+  "label": "significant"
+ },
+ {
+  "text": "Housing officer: noted that rear boundary wall appears to bulge slightly at the middle, approx 10cm. No cracks, no movement since last year. Neighbouring garden is unused. Add to monitor list, re-inspect in 6 months.",
+  "label": "significant"
+ },
+ {
+  "text": "I noticed the electric hob rings don't heat properly and one is cracked and a bit sparky when I switch it on, it's the built-in one that you put in. I used to cook on it but now we use the microwave",
+  "label": "significant"
+ },
+ {
+  "text": "Bathroom sink waste pipe is leaking on to the floor below, slow drip at the join. We put a bucket. The floor is getting a bit warped. Not near any sockets",
+  "label": "significant"
+ },
+ {
+  "text": "the front door of the flat has a lock that works but the door is bowed and wont fully close, someone could probably open it with a good shove. We've not had any issues and we put the chain on at night",
+  "label": "significant"
+ },
+ {
+  "text": "So the thing is the kitchen ceiling has dropped a couple of inches in one corner where the old leak was and I can see the plasterboard joint opened. Nothing has come down. We are mostly out all day. Whoever looks at it should do it soon",
+  "label": "significant"
+ },
+ {
+  "text": "Both kitchen cupboard doors under the sink fell off because the base has rotted from a slow leak. Pipe is fine now but the wood is wet, mouldy and smells. Not a danger, just filthy and getting worse and mice use it",
+  "label": "significant"
+ },
+ {
+  "text": "My room has no heating at all, radiator removed in the works and never refitted. I am 30, healthy, and have a plug-in heater and work from home. Cold mornings are rough but I'm coping. Please refit the radiator soon",
+  "label": "significant"
+ },
+ {
+  "text": "Shared garden steps have loose handrail and a missing step edge. It is a risk but the residents in the block are young families and workers. Would like fixed before the dark nights.",
+  "label": "significant"
+ },
+ {
+  "text": "Landing window has a broken lock and the frame has some rot. Not been forced. Can be opened by pushing. 2nd floor so a climb is unlikely. Fix when you can but this month.",
+  "label": "significant"
+ },
+ {
+  "text": "Hi, the drain outside our back door is blocked and the gully overflows after any rain, pooling water on the patio and getting into the shed. Smells a bit but no sewage as such. Please unblock this fortnight",
+  "label": "significant"
+ },
+ {
+  "text": "Contractor: Lead flashing stolen from porch roof, causing water to enter the front hall ceiling. Plaster stained and damp, no sag, no electrics affected. Occupants a couple in their 40s. Temporary cover fitted, permanent repair required within 15 working days.",
+  "label": "significant"
+ },
+ {
+  "text": "Lots of wet in the cupboard under the stairs where the pipe fitting is dripping. The meter box is in there but dry. Under the stairs has black mould on all 3 walls. Plumber needs to tighten the joint and treat it. It is just storage",
+  "label": "significant"
+ },
+ {
+  "text": "Kitchen fire door has a missing seal and gap at the bottom, also self closer is stiff. The fire risk assessment flagged it as medium. Smoke alarms all work. Flat has two working adults.",
+  "label": "significant"
+ },
+ {
+  "text": "no smell of gas or anything, just asking when my annual gas service is due as the letter hasnt come yet",
+  "label": "neither"
+ },
+ {
+  "text": "Hi, my nan is 89 and lives with me, the bathroom tap is dripping a bit and the washer needs changing. its not a rush, just when someone is passing",
+  "label": "neither"
+ },
+ {
+  "text": "the neighbours have loud music till 2am most weekends, tried talking to them. can you send them a letter. no damage or anything just the noise",
+  "label": "neither"
+ },
+ {
+  "text": "Please can you tell me how to pay my rent by direct debit, I can't find it on the portal. Thanks",
+  "label": "neither"
+ },
+ {
+  "text": "The gas leak last winter was sorted by the engineer within the hour and everything has been fine since. I just want to say thank you to the team and ask for a copy of the safety certificate",
+  "label": "neither"
+ },
+ {
+  "text": "my washing machine broke and i think its leaking from the hose. its my own machine, i bought it myself, is it the landlord's job to fix it?",
+  "label": "neither"
+ },
+ {
+  "text": "Small bit of mould on the bathroom sealant round the bath, the usual stuff. I bleached it and it is gone. Would like the bath resealed at some point, no rush. We have a baby but she's absolutely fine and the room is dry",
+  "label": "neither"
+ },
+ {
+  "text": "Mum has dementia and is 85 but the problem is the cupboard door in the kitchen is hanging on one hinge. Nothing else wrong. She hasn't been bothered, I just want it fixed sometime",
+  "label": "neither"
+ },
+ {
+  "text": "I have been told about a parking permit scheme for residents. How do I apply? I have a blue badge",
+  "label": "neither"
+ },
+ {
+  "text": "Heating works great, flat is lovely and warm, just wanted to ask if the thermostat can be moved from the hall to the living room because it's awkward to reach. No hurry.",
+  "label": "neither"
+ },
+ {
+  "text": "Housing officer note: routine estate inspection. Communal areas clean, lighting working, no hazards noted. Paintwork on landing flaking, add to planned decoration programme.",
+  "label": "neither"
+ },
+ {
+  "text": "the paint is peeling in the corner of the bedroom ceiling where there was a leak last year, the leak was fixed and its dry now, I just would like it painted over",
+  "label": "neither"
+ },
+ {
+  "text": "Hi there. A tile fell off the kitchen wall behind the cooker, adhesive gone dry, no one hurt and no danger. Please can someone refix it",
+  "label": "neither"
+ },
+ {
+  "text": "Voicemail. Hello, it's about my back garden, the grass is overgrown and next door's cat keeps coming in, and also I wondered if you could cut the hedge, as it's been two years since the last time. Thanks very much, bye.",
+  "label": "neither"
+ },
+ {
+  "text": "my front door key is hard to turn in the lock but it still opens and locks every time. Can you oil the lock or get a new key cut",
+  "label": "neither"
+ },
+ {
+  "text": "Contractor: Attended tenant's request for loose kitchen drawer front. Refitted with new screws. No other issues noted. Job complete, no follow-on required.",
+  "label": "neither"
+ },
+ {
+  "text": "asking about getting a transfer to a ground floor flat because of my knee, doc letter attached to previous email. Not a repair issue, just waiting list queries",
+  "label": "neither"
+ },
+ {
+  "text": "theres a funny smell in the bin store but its only bin day stuff and its just the usual. The council are late taking it away. Dont think theres an issue with the building",
+  "label": "neither"
+ },
+ {
+  "text": "the doorbell does not work. thats all. its been a few weeks. battery maybe",
+  "label": "neither"
+ },
+ {
+  "text": "Neighbour dispute: my neighbour parks across my drive entrance and shouts when I ask them to move. Can the housing team write to them please?",
+  "label": "neither"
+ },
+ {
+  "text": "Carbon monoxide alarm chirped once last month and I replaced the battery and it hasnt done it since. Engineer from the boiler service said it was low battery. Just checking if I need to do anything else.",
+  "label": "neither"
+ },
+ {
+  "text": "Support worker here. Client is 70, in good health and lives alone. He has asked about getting a grab rail by the front door, no falls at all, just a nice to have. Please can an OT referral be arranged",
+  "label": "neither"
+ },
+ {
+  "text": "We reported mould in the bathroom in 2023 and it was treated, and its been fine since, the flat is dry and warm. We got the letter about the review of our case. Could you update our contact details though, phone changed",
+  "label": "neither"
+ },
+ {
+  "text": "Can you tell me when the external decorating of our block will take place? We were told this year and haven't seen any scaffolding.",
+  "label": "neither"
+ },
+ {
+  "text": "I think that my kitchen tap is a bit stiff and it's hard for me to turn it with arthritis, but it does run fine and hot and cold works. An easier lever tap would be nice but its not a big problem.",
+  "label": "neither"
+ },
+ {
+  "text": "my tv aerial socket on the wall isnt working in the bedroom so i cant get the tv there, living room one is fine",
+  "label": "neither"
+ },
+ {
+  "text": "Housing officer note: Tenant requested a new kitchen under the capital programme. Informed kitchen is 14 years old and is not due until 2029. No defects reported, units sound, worktop clean. No action other than updating tenant.",
+  "label": "neither"
+ },
+ {
+  "text": "The oven stopped heating, it is the tenants own freestanding electric cooker, not the landlord's. I am asking if you have a list of recommended repair firms.",
+  "label": "neither"
+ },
+ {
+  "text": "There is some scuffing and scratches on the lounge walls from the previous tenant and I would like it repainted. Nothing wrong with the structure, the flat is dry. Please add me to the list for redecoration",
+  "label": "neither"
+ },
+ {
+  "text": "I live on the 4th floor and the lift is being slow, taking about 5 minutes to come, but works and I use the stairs anyway. Mention in case someone could look at it at the next service.",
+  "label": "neither"
+ },
+ {
+  "text": "Hello my baby is 3 weeks old and my toilet seat is loose and wobbles. Toilet works and flushes. Bathroom is warm and dry. Can anyone come and tighten it.",
+  "label": "neither"
+ },
+ {
+  "text": "neighbours dog barks all day while they're at work. I know it's not for you to fix but who do i contact",
+  "label": "neither"
+ },
+ {
+  "text": "Tenant rang to say gas smell reported last Thursday has been checked by the gas network and was from a street main outside, now repaired. All fine. They want a call back to confirm the incident is closed on our system",
+  "label": "neither"
+ },
+ {
+  "text": "I have a small damp patch on the outside wall of the shed, nothing to do with the house. Is the shed my responsibility or yours?",
+  "label": "neither"
+ },
+ {
+  "text": "letterbox flap is stiff and squeaks. The postman complained! Can it be oiled or swapped",
+  "label": "neither"
+ },
+ {
+  "text": "Complaint: the grounds team left grass cuttings on my path two weeks ago and it's still there. No hazard, just untidy",
+  "label": "neither"
+ },
+ {
+  "text": "Resident asked for confirmation of the date of the last electrical safety check (EICR) for her flat. Records show satisfactory EICR dated this spring. Provided copy. No faults. She just wanted for her records",
+  "label": "neither"
+ },
+ {
+  "text": "cracked paving slab at the bottom of the garden, nobody uses that part. It's more than 3 months. just noting it in case you do a garden survey sometime",
+  "label": "neither"
+ },
+ {
+  "text": "hi, my radiator in the box room has a small drip of water coming from the valve once an hour or so. I put a towel under it. Heating works. Not near electrics",
+  "label": "neither"
+ },
+ {
+  "text": "I wanted to say the smoke alarm beeps once every minute and I thought it's the battery, put in a new battery and now it's fine. Silly me. Sorry to have wasted your time",
+  "label": "neither"
+ },
+ {
+  "text": "Query about my service charge statement, seems higher than last year, can you send the breakdown? Not sure if the lift cost is right",
+  "label": "neither"
+ },
+ {
+  "text": "Nothing is wrong with my flat. I just wanted to ask if it's ok to put up a washing line on the balcony and a bird feeder",
+  "label": "neither"
+ },
+ {
+  "text": "the plastic cover on my window handle snapped so the handle's loose, but the window shuts and locks as normal. I'm on the 2nd floor. Could do with a new one",
+  "label": "neither"
+ },
+ {
+  "text": "Anonymous. The man in flat 12 keeps a lot of bikes in the corridor, and has loud friends visiting at night. Not a danger but its anti social. Can you have a word",
+  "label": "neither"
+ },
+ {
+  "text": "call from tenant. one bulb gone in the light fitting in the hall and he cannot reach it because of the high ceiling. he's 71 but the hallway has another light and he is fine. Asked if the maintenance could change the bulb when passing.",
+  "label": "neither"
+ },
+ {
+  "text": "Contractor note: Attended to a report of damp in the airing cupboard. Found it was damp towels, not building damp. No moisture reading on walls. Tenant advised. No further action.",
+  "label": "neither"
+ },
+ {
+  "text": "The pull cord in the bathroom snapped. Light switch outside still works. Can you replace the pull cord at the next visit?",
+  "label": "neither"
+ },
+ {
+  "text": "Housing officer note. Tenant said black spots seen on bedroom wall; on inspection this was soot marks from candles. Wall dry, no damp, no mould. Advised tenant. Case closed.",
+  "label": "neither"
+ },
+ {
+  "text": "my grandson is 18 months and there is a scratch on the bedroom door, and I would like to know whether the housing association replaces this. I am happy to pay if need",
+  "label": "neither"
+ },
+ {
+  "text": "Last winter our boiler broke down for three days which was horrible but its fixed and has been fine since. Just want to say that the engineer was very helpful and can I get a service booked for this autumn?",
+  "label": "neither"
+ },
+ {
+  "text": "There's a crack in the render by the front door about 15cm long and hairline, appeared maybe 5 years ago. It hasn't changed. Neighbours have it too. Could be filled at some point.",
+  "label": "neither"
+ },
+ {
+  "text": "Can I get a copy of my tenancy agreement? I think I've lost mine. Also is there an update on the new windows programme?",
+  "label": "neither"
+ },
+ {
+  "text": "One of the hob rings on the electric hob works slowly, takes ages to boil. No sparks, no smells, just slow. Other 3 rings are fine. I know it's old.",
+  "label": "neither"
+ },
+ {
+  "text": "neighbour dumping rubbish in the shared garden, mattresses and stuff, can be collected. No pests as such but untidy. You may know who it is",
+  "label": "neither"
+ },
+ {
+  "text": "I'm 82 and the draughty letterbox flaps in the wind and makes noise at night. The flat is warm, heating great. Could they fit a brush? just a thought",
+  "label": "neither"
+ },
+ {
+  "text": "I'd like permission to fit a satellite dish at my house please, which wall can I put it on?",
+  "label": "neither"
+ },
+ {
+  "text": "Doorbell button outside has come off the wall but wires are not live. They're the low voltage type. It looks messy. Could it be refitted and wires covered some time.",
+  "label": "neither"
+ },
+ {
+  "text": "hello. my son is 4 and has asthma but the house is perfectly dry and warm and clean. I'm only ringing because the back garden gate sticks and he cant open it. It's not an issue for his health at all",
+  "label": "neither"
+ },
+ {
+  "text": "Contractor note: No access x2. Tenant not in. Left card. Job (replace kitchen cabinet door) remains open. Rebook for next available.",
+  "label": "neither"
+ },
+ {
+  "text": "Please can someone come and measure for blinds? I've been told the housing team provides them in the sheltered scheme.",
+  "label": "neither"
+ },
+ {
+  "text": "I'd like to complain that the housing officer did not call me back after my phone call last week about the lift contract. No hazard, I just feel ignored.",
+  "label": "neither"
+ },
+ {
+  "text": "Dear sir, I want to ask when the cleaning company come to clean the stairs, because I not see them for 3 weeks. The stairs not dirty too much, only I want to know the day. Thank you.",
+  "label": "neither"
+ },
+ {
+  "text": "im on universal credit and my rent account shows arrears but I paid last week. can u check the account pls",
+  "label": "neither"
+ },
+ {
+  "text": "Social worker query: could you confirm who is the named housing officer for my client at the scheme? No repairs or safety issues, just need a contact for a care plan review.",
+  "label": "neither"
+ },
+ {
+  "text": "my cat flap needs fitting in the back door. Do I need permission",
+  "label": "neither"
+ },
+ {
+  "text": "The gas smell has gone now, was only the neighbour's barbecue lighter fluid drifting over the fence, no leak. Nothing needed, please close the report I made yesterday",
+  "label": "neither"
+ },
+ {
+  "text": "wardrobe door has come off in my bedroom, tenant fitted wardrobe i think but not sure. Could you tell me whose job it is",
+  "label": "neither"
+ },
+ {
+  "text": "Resident asked for an update about the planned heating upgrade due next year. She says the heating works fine at the moment, it's warm and no complaints, just wants a date for the work",
+  "label": "neither"
+ },
+ {
+  "text": "There is mould on a small area of grout between the bathroom tiles, about the size of a coin. Cleaned with bleach spray and it's fine. Baby is 8 months and healthy. I just wanted to ask whether you recommend any spray",
+  "label": "neither"
+ },
+ {
+  "text": "Hi my fridge freezer is making a loud humming noise and its my own appliance. Sorry to bother you, can you recommend somebody",
+  "label": "neither"
+ },
+ {
+  "text": "the car park barrier is stuck up and so we get cars parking without permits. Not a safety issue. Annoying for residents who pay",
+  "label": "neither"
+ },
+ {
+  "text": "Contractor note: Visited to quote for new fence panel to boundary. Panel intact, only faded. Tenant is requesting replacement for appearance. Not a repair. Advised cosmetic, may be considered under planned works.",
+  "label": "neither"
+ },
+ {
+  "text": "I feel quite cold at night but it's because I won't put the heating on, because of the bills. The boiler works fine. Is there a grant I can apply for?",
+  "label": "neither"
+ },
+ {
+  "text": "Several of the wall tiles in the kitchen have small chips. nothing dangerous. Wonder if the housing will replace them",
+  "label": "neither"
+ },
+ {
+  "text": "just a note that my brother got stuck in the lift for 5 minutes last week and now it's working perfectly. Not anything to do with me. Just telling you in case you should check records",
+  "label": "neither"
+ },
+ {
+  "text": "Voicemail transcript. Hi it's, um, Brenda from the, er, upstairs. I'm calling because I haven't had the newsletter and I wanted to know if the coffee morning is still on Thursday. And can you also tell the gardeners that they've missed my bit of the lawn. Right. Thanks. Bye.",
+  "label": "neither"
+ },
+ {
+  "text": "The kitchen light is a bit dim and the bulb blows quite often, probably a cheap bulb. The wiring is fine, there's no heat from it. Can you tell me what bulb type to buy",
+  "label": "neither"
+ },
+ {
+  "text": "I'd like to request an adaptation, a second stair rail, for my husband who is 80. He uses the stairs fine at the moment and has never fallen. The occupational therapist suggested it as a precaution",
+  "label": "neither"
+ },
+ {
+  "text": "HO note: Anti-social behaviour complaint, noise from flat 8 (loud TV, 9pm-11pm). Spoken to neighbour. Informal warning given. No safety concerns, no damage. Review in 2 weeks.",
+  "label": "neither"
+ },
+ {
+  "text": "The damp patch on my living room ceiling we reported in July has been fixed and repainted, thanks. All dry now. Just to confirm for the record that everything has been done",
+  "label": "neither"
+ },
+ {
+  "text": "toilet roll holder is loose in the bathroom, falling off the wall. just needs screws",
+  "label": "neither"
+ },
+ {
+  "text": "I think there is a pest control charge on my service charge, I didn't have pests ever. Can you explain the charge?",
+  "label": "neither"
+ },
+ {
+  "text": "Kitchen taps in my 1 bed flat run slow, about half a pint a minute, but water comes out hot and cold. Pressure could be a street issue. Not urgent",
+  "label": "neither"
+ },
+ {
+  "text": "The balcony light has a dead bulb. I live on the 7th floor and my balcony is not used in winter. Please replace when you do your block lighting round. There are no safety issues.",
+  "label": "neither"
+ },
+ {
+  "text": "I'd like to swap homes with someone through the mutual exchange, how do I register",
+  "label": "neither"
+ },
+ {
+  "text": "hey, got a wasp in the kitchen, there's a nest in the neighbour's garden shed I think. its a nuisance but nobody's been stung. Is it a landlord thing",
+  "label": "neither"
+ },
+ {
+  "text": "Elderly neighbour here. The lady at no. 6 is 91 and her curtain rail has fallen down. She is fine and warm and comfy, we put the curtain on a chair. She said it can wait until the handyman comes next month.",
+  "label": "neither"
+ },
+ {
+  "text": "I have a new baby due in 6 weeks and I would like to know if I can get a bigger house, we are in a 1 bed. No repairs are needed. Could you tell me about the housing list",
+  "label": "neither"
+ },
+ {
+  "text": "Contractor: Carried out gas safety check at the property. All appliances safe, no leaks, flue ok, CO alarm tested. Certificate issued and left with tenant. No action.",
+  "label": "neither"
+ },
+ {
+  "text": "the paint on my front door is faded and peeling. its green and I would like it to be blue. Allowed?",
+  "label": "neither"
+ },
+ {
+  "text": "we got a big flyer about fire safety and I wonder where the assembly point is for our block",
+  "label": "neither"
+ },
+ {
+  "text": "Is it possible to get a quote for new carpets in the hall? The old carpet is ugly but nothing is torn or loose, it's just worn thin and stained",
+  "label": "neither"
+ },
+ {
+  "text": "Cracked bathroom mirror, cabinet is mine, I bought it. Is there a charge if you replace it",
+  "label": "neither"
+ },
+ {
+  "text": "hello, I just wanted to check that my smoke alarm works and that I know how to test it as I'm a new tenant and 25. It's on the ceiling and flashes green. Is that normal?",
+  "label": "neither"
+ },
+ {
+  "text": "someone has graffiti on the wall by the bin store, nothing offensive. Can the cleaners come and remove it?",
+  "label": "neither"
+ },
+ {
+  "text": "Support worker: Mr R is 76 with COPD. He asked me to request a new bathroom mat for the shower. The house is dry, warm and well ventilated, no mould or damp. No concerns. It's his own purchase, just confirming who orders.",
+  "label": "neither"
+ },
+ {
+  "text": "Our hallway radiator is too hot to touch and loud, bangs when it heats up, but it heats the hall fine and I can turn it down. Just noisy. Not a safety issue I think",
+  "label": "neither"
+ },
+ {
+  "text": "My upstairs neighbour's washing machine is loud when it spins. I know it is not a repair but could you have a word",
+  "label": "neither"
+ },
+ {
+  "text": "The blind cord in the baby's room is long. This is my own blind but I wondered if you provide cleats. 2 year old lives here.",
+  "label": "neither"
+ },
+ {
+  "text": "I'm writing to complain about the grass cutting contractor, they cut around the edge of the lawn but not the middle. the lawn looks daft",
+  "label": "neither"
+ },
+ {
+  "text": "mould smell in the garden shed which is damp. Shed is used for tools only, the bikes are fine. Nothing to do with house",
+  "label": "neither"
+ },
+ {
+  "text": "Hi can I paint my walls a different colour? Never lived in a council flat before",
+  "label": "neither"
+ },
+ {
+  "text": "concerned neighbour: bins weren't emptied today. Black and green all overflowing in the road. Council contractor not landlord probably. Which one do I ring?",
+  "label": "neither"
+ },
+ {
+  "text": "We have a very small crack in the plaster above the bedroom door, hairline, long standing and not growing. Our surveyor friend told us it is superficial from settlement. We'd like it filled when you decorate",
+  "label": "neither"
+ },
+ {
+  "text": "tenant phoned worried about a buzzing noise in the fridge area, it was the tenant's own freezer compressor, switching off and on as normal. It turned out nothing was wrong, tenant satisfied. Logged for information",
+  "label": "neither"
+ },
+ {
+  "text": "I got an email saying you're going to check my smoke alarms next month, will you be giving notice of the day and do I need to be in?",
+  "label": "neither"
+ },
+ {
+  "text": "my son is 2 and he scribbled over the walls with crayons, I will repaint but can i get the paint from you",
+  "label": "neither"
+ },
+ {
+  "text": "The hedge between us and the next house has grown over the pavement and blocks the path a little bit. People can still pass. The council may need to cut it, the owner is next door",
+  "label": "neither"
+ },
+ {
+  "text": "Daughter here, my mum is 88 and the one thing is her kitchen cupboard handles are stiff and hard for her hands, not urgent. She is warm, safe and well. Is it possible to get easy grip handles?",
+  "label": "neither"
+ },
+ {
+  "text": "My heating comes on at the wrong time, set to 6am but comes on at 5. The boiler timer clock probably went out in the power cut. Heating works fine. How do I reset it?",
+  "label": "neither"
+ },
+ {
+  "text": "I think my broadband socket is on the wrong wall. Who do I ask to move it? I know it's not the landlord's, I only want to know the rules",
+  "label": "neither"
+ },
+ {
+  "text": "Housing officer: Tenant raised a complaint about the shared washing line area being cluttered with others' belongings. No hazards. Advised tenant of community noticeboard process. Closed.",
+  "label": "neither"
+ },
+ {
+  "text": "someone keeps leaving shopping trollies in the car park at the front. Could you move them please",
+  "label": "neither"
+ },
+ {
+  "text": "I want to thank you. The mould in my bedroom last month was sorted very promptly, they came out the next day and treated it and fixed the extractor. All good now. My lung condition is much better",
+  "label": "neither"
+ },
+ {
+  "text": "Contractor note: Tenant reported dripping tap in the bathroom. Replaced washer. Tested, no leak. Job complete.",
+  "label": "neither"
+ },
+ {
+  "text": "How come my neighbour got new windows and not me? Mine are old but they close and don't leak. Just wondering when mine are due. No hurry.",
+  "label": "neither"
+ },
+ {
+  "text": "The signal for my intercom is crackling and it's hard to hear the visitors, but the door release works, and the main door locks fine behind visitors. Wondered whether it could be looked at in the next survey",
+  "label": "neither"
+ },
+ {
+  "text": "There are some scratches on my kitchen worktop and a coffee ring that wont come off. Is it for the landlord to replace? I don't mind paying",
+  "label": "neither"
+ },
+ {
+  "text": "Mother is blind and 79, her stair carpet is worn but secure, she has lived here 30 years and used the stairs without any issue. I'd just like a quote for a new one if the housing association does that",
+  "label": "neither"
+ },
+ {
+  "text": "Can I ask what the guidance is on keeping a small dog in a flat? I read the tenancy but its not clear to me. No hurry at all.",
+  "label": "neither"
+ }
+]
