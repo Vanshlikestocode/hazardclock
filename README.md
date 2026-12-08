@@ -1,5 +1,11 @@
 # Hazardclock
 
+**[Try it live](https://hazardclock.vercel.app)**: no sign-up needed.
+
+[![Hazardclock home page](docs/images/home.jpg)](https://hazardclock.vercel.app)
+
+![Hazardclock in use](docs/images/in-use.jpg)
+
 Helps small social landlords in England meet Awaab's Law deadlines. It shows which home's clock runs out next, the rule behind each date, and the evidence for what was done.
 
 An aid, not legal advice.
